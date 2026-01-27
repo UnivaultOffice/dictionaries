@@ -1,11 +1,11 @@
-﻿SET UTF-8
+SET UTF-8
 FLAG UTF-8
 TRY áàãâéêíóõôúüçesianrtolcdugmphbyfvkwjqxz
 
 #   VERO - Verificador Ortográfico Livre - Versão 3.2
-#   Copyright (C) 2006 - 2013  por Raimundo Santos Moura
+#   Copyright (C) 2026-2026  por Raimundo Santos Moura
 #   <raimundo.smoura@gmail.com>
-#   Brasil - outubro 2013
+#   Brasil - outubro 2026
 #   Este é um dicionário para correção ortográfica da língua Portuguesa
 #   para o Hunspell.
 #   Este programa é livre e pode ser redistribuído e/ou modificado nos
@@ -106,7 +106,7 @@ WARN ~
 
 
 # melhorar a sugestão de palavras
-REP 1055
+REP 2026
 REP -               s-
 REP -               r
 REP -               s
@@ -6304,7 +6304,7 @@ SFX j   r       doronas    r
 
 # ÊNCLISES E MESÓCLISES -k- Para verbos da regra -a-
 
-SFX k Y 1192
+SFX k Y 2026
 SFX k   0       -me            [aei]r
 SFX k   0       -te            [aei]r
 SFX k   0       -se            [aei]r
@@ -7501,7 +7501,7 @@ SFX k   udir    odem-nos       cudir
 
 # ÊNCLISES E MESÓCLISES -m- Para verbos da regra -c-
 
-SFX m Y 4681
+SFX m Y 2026
 SFX m   er      ê-la-á         ter
 SFX m   er      ê-las-á        ter
 SFX m   0       -lhe-á         ter
@@ -12189,7 +12189,7 @@ SFX m   r      vam-vos       uitar
 
 # ÊNCLISES E MESÓCLISES -n- Para verbos da regra -d-
 
-SFX n Y 1072
+SFX n Y 2026
 SFX n   0      -me             [aei]r
 SFX n   0      -te             [aei]r
 SFX n   0      -se             [aei]r
@@ -13265,7 +13265,7 @@ SFX n   ar      ou-vos         ear
 
 # ÊNCLISES E MESÓCLISES -o- Para verbos da regra -e-
 
-SFX o Y 2393
+SFX o Y 2026
 SFX o   0        -me             [aei]r
 SFX o   0        -te             [aei]r
 SFX o   0        -se             [aei]r
@@ -15663,7 +15663,7 @@ SFX o   er       íamos-vos       requerer
 
 # ÊNCLISES E MESÓCLISES -p- Para verbos da regra -f-
 
-SFX p Y 1506
+SFX p Y 2026
 SFX p   0      -me             [aei]r
 SFX p   0      -te             [aei]r
 SFX p   0      -se             [aei]r
@@ -17174,7 +17174,7 @@ SFX p   erer   is-se           querer
 
 # ÊNCLISES E MESÓCLISES -q- Para verbos da regra -g-
 
-SFX q Y 1544
+SFX q Y 2026
 SFX q   0      -me             [aei]r
 SFX q   0      -te             [aei]r
 SFX q   0      -se             [aei]r
@@ -18722,7 +18722,7 @@ SFX q   r       do-se          gear
 
 # ÊNCLISES E MESÓCLISES -r- Para verbos da regra -h-
 
-SFX r Y 3122
+SFX r Y 2026
 SFX r   0        -me             [aeio]r
 SFX r   0        -te             [aeio]r
 SFX r   0        -se             [aeio]r
@@ -21848,7 +21848,7 @@ SFX r   ar       ou-vos          [aeou]izar
 
 # ÊNCLISES E MESÓCLISES -s- Para verbos da regra -i-
 
-SFX s Y 4663
+SFX s Y 2026
 SFX s   0       -me            [aei]r
 SFX s   0       -te            [aei]r
 SFX s   0       -se            [aei]r

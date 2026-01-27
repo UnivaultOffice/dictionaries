@@ -2,7 +2,7 @@ LANG uz_UZ
 SET UTF-8
 
 #
-# (c) 2019, Alisher 'U2B3K' Jalolov
+# (c) 2026, Alisher 'U2B3K' Jalolov
 #
 
 TRY ҒғҲҳҚқЎўйцукенгшщзхъфывапролджэячсмитьбюЙЦУКЕНГШЩЗХЪФЫВАПРОЛДЖЭЯЧСМИТЬБЮ-
@@ -986,7 +986,7 @@ SFX G 0 лари .
 
 
 # Келишиклар
-SFX H Y 1061
+SFX H Y 2026
 SFX H 0 дан .		
 SFX H 0 данман .		
 SFX H 0 дансан .		

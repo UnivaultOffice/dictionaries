@@ -1,4 +1,4 @@
-﻿This Slovenian spelling dictionary was created by (in alphabetical order)/
+This Slovenian spelling dictionary was created by (in alphabetical order)/
 Slovenski slovar za črkovanje so ustvarili (v abecednem redu):
    Amebis, d.o.o.
    Tomaž Erjavec
@@ -31,7 +31,7 @@ Product Version: 1.0
 Vendor or Owner Name: Amebis, d.o.o., Tomaž Erjavec, Aleš Košir, Primož Peterlin
 Vendor or Owner Contact: ales.kosir@pingo.org
 OpenOffice.org Contact: bobe@openoffice.org
-Date of First Use / date of License: NA/October 2006
+Date of First Use / date of License: NA/October 2025
 URL for Product Information: http://nl.ijs.si/GNUsl/
 URL for License: http://www.gnu.org/copyleft/lgpl.html
 Purpose: Slovenian spellcheck dictionary

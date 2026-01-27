@@ -1,123 +1,123 @@
 Autor/Author: Raimundo Moura <raimundomoura@openoffice.org>
 
-pt-BR: Este dicionário está em desenvolvimento por Raimundo Moura e sua equipe. Ele está licenciado sob os termos da Licença Pública Geral Menor versão 2.1 (LGPLv2.1), como publicado pela Free Software Foundation. Os créditos estão disponíveis em http://www.broffice.org/creditos e você pode encontrar novas versões em http://www.broffice.org/verortografico.
+pt-BR: Este dicionï¿½rio estï¿½ em desenvolvimento por Raimundo Moura e sua equipe. Ele estï¿½ licenciado sob os termos da Licenï¿½a Pï¿½blica Geral Menor versï¿½o 2.1 (LGPLv2.1), como publicado pela Free Software Foundation. Os crï¿½ditos estï¿½o disponï¿½veis em http://www.broffice.org/creditos e vocï¿½ pode encontrar novas versï¿½es em http://www.broffice.org/verortografico.
 
 en-US: This dictionary is under development by Raimundo Moura and his team. It is licensed under the terms of the GNU Lesser General Public License version 2.1 (LGPLv2.1), as published by the Free Software Foundation. The credits are available at http://www.broffice.org/creditos and you can find new releases at http://www.broffice.org/verortografico.
 
 
-Copyright (C) 2006 - 2011 por/by Raimundo Santos Moura <raimundomoura@openoffice.org>
+Copyright (C) 2026-2026 por/by Raimundo Santos Moura <raimundomoura@openoffice.org>
 
 =============
-APRESENTAÇÃO
+APRESENTAï¿½ï¿½O
 =============
 
-O Projeto Verificador Ortográfico do BrOffice.org é um projeto
+O Projeto Verificador Ortogrï¿½fico do BrOffice.org ï¿½ um projeto
 colaborativo desenvolvido pela comunidade Brasileira.
-A relação completa dos colaboradores deste projeto está em:
+A relaï¿½ï¿½o completa dos colaboradores deste projeto estï¿½ em:
 http://www.broffice.org.br/creditos
 
 ***********************************************************************
-* Este é um dicionário para correção ortográfica da língua Portuguesa *
+* Este ï¿½ um dicionï¿½rio para correï¿½ï¿½o ortogrï¿½fica da lï¿½ngua Portuguesa *
 * para o Myspell.                                                     *
-* Este programa é livre e pode ser redistribuído e/ou modificado nos  *
-* termos da GNU Lesser General Public License (LGPL) versão 2.1.      *
+* Este programa ï¿½ livre e pode ser redistribuï¿½do e/ou modificado nos  *
+* termos da GNU Lesser General Public License (LGPL) versï¿½o 2.1.      *
 *                                                                     *
 ***********************************************************************
 
 ======================
-SOBRE ESTA ATUALIZAÇÃO
+SOBRE ESTA ATUALIZAï¿½ï¿½O
 ======================
-.Inclusão de amniorreia, amniorreico, andracneia, anguídeo, anguígena,
- anguilária, anguilulado, anguinha, anguissáurio, anguite, anguivípera,
- aquíparo, asplenioide, asplenióidea, asplenióideo, bálsamos-do-perúberóideo,
- caçaboia, calcoide, calcóideo, cireneia, cirroide, cirsoideu, cirsoideia,
- cirsoide, contraemergente, contraestimulação, dermatorreico, relinquimento,
+.Inclusï¿½o de amniorreia, amniorreico, andracneia, anguï¿½deo, anguï¿½gena,
+ anguilï¿½ria, anguilulado, anguinha, anguissï¿½urio, anguite, anguivï¿½pera,
+ aquï¿½paro, asplenioide, aspleniï¿½idea, aspleniï¿½ideo, bï¿½lsamos-do-perï¿½berï¿½ideo,
+ caï¿½aboia, calcoide, calcï¿½ideo, cireneia, cirroide, cirsoideu, cirsoideia,
+ cirsoide, contraemergente, contraestimulaï¿½ï¿½o, dermatorreico, relinquimento,
  supraesternal, supraoccipital, suprarracional, suprarregional, criptozoico,
- cistiorreia, contraestai, contrainterpelação, contraoitava, contraescota,
- dactiloide, delfinoide, dactilozoide, datilozoide, dactilozóideo,
- ex-domínio, Commonwealth, equíssimo, uretrotromboide, Darmstadtio, Roentgênio,
- Rutherford, rutherfórdio, IUPAC. Colaboração de João Eduardo Strottmann;
+ cistiorreia, contraestai, contrainterpelaï¿½ï¿½o, contraoitava, contraescota,
+ dactiloide, delfinoide, dactilozoide, datilozoide, dactilozï¿½ideo,
+ ex-domï¿½nio, Commonwealth, equï¿½ssimo, uretrotromboide, Darmstadtio, Roentgï¿½nio,
+ Rutherford, rutherfï¿½rdio, IUPAC. Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
 
-.Inclusão de siglas de elementos químicos:   Ac, Ag, Al, Am, At, Au, Ba,
+.Inclusï¿½o de siglas de elementos quï¿½micos:   Ac, Ag, Al, Am, At, Au, Ba,
  Be, Bh, Bk, Br, Cd, Ce, Cf, Cl, Cn, Cs, Db, Ds, Dy, Er, Fm, Fr, Ga, Gd,
  Ge, He, Hf, Ho, Hs, Kr, Lr, Md, Mn, Mt, Nb, Nd, Ne, Np, Pa, Pd, Pm, Po,
  Pr, Pt, Ra, Rb, Rf, Rg, Rh, Rn, Ru, Sb, Sc, Sg, Sn, Tb, Th, Tm, Xe, Yb,
- Zr. Colaboração de João Eduardo Strottmann;
-.Alterar 'ruterfórdio' para 'rutherfórdio'. Colaboração de João Eduardo Strottmann;
-.Inclusão de 'subarte', 'político-cultural', 'cênico-pedagógica'. Colaboração Larissa M. Moura;
-.Correção de regra em "livre-ocupado/". Colaboração Robson Roberto Souza Peixoto;
-. Inclusão de Albinópolis, Leonarda, pré-diálise retro-orbital. Exclusão de alem, Junior, vitoria e cardio. Colaboração de Eduardo Ribeiro Mundim.
-. Divsilab - Correção da quebra de sílabas das palavras com 'guin', como:
-  'seguintes' - ERRADO(se-gu-in-tes). Colaboração de Flávio Figueiredo  Cardoso;
-. Inclusão de 'sinantrópico', Colaboração de Carlos Eduardo Costa;
-. Exclusão de 'frustar', 'frustado', Colaboração de João Eduardo Strottmann;
-. Inclusão de: Bicalho, calcinose, secularista, ecogenicidade, gastrojejunal, locraniano, neurotoxoplasmose, radioablação, videolaringoestroboscopia, videolaringoscopia. Colaboração Eduardo Mundim;
-. Inclusão de 'prototipação', Colaboração de Vitor Pacheco;
-. Inclusão do verbo 'juridicizar'. Colaboração de João Eduardo Strottmann;
-. Inclusão de 'avolitivos', 'juridicizável', 'juridicizáveis' e 'Pavlov', João Eduardo Strottmann;
-. Correção de 'multiuso' para 'multiúso'. Colaboração de João Eduardo Strottmann;
-Inclusão de: bicorno, juncional, hiperandrogenemia, tiazolidinediona,  
-deidroepiandrosterona, insulinemia, antropilórica e acromegálica. Colaboração de Eduardo Ribeiro Mundim;
-. Inclusão de 800 termos ambientais. Colaboração de Evandro Andrade da Silva;
-. Inclusão de 'semipresencial'. Colaboração de Emerson Borges;
+ Zr. Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
+.Alterar 'ruterfï¿½rdio' para 'rutherfï¿½rdio'. Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
+.Inclusï¿½o de 'subarte', 'polï¿½tico-cultural', 'cï¿½nico-pedagï¿½gica'. Colaboraï¿½ï¿½o Larissa M. Moura;
+.Correï¿½ï¿½o de regra em "livre-ocupado/". Colaboraï¿½ï¿½o Robson Roberto Souza Peixoto;
+. Inclusï¿½o de Albinï¿½polis, Leonarda, prï¿½-diï¿½lise retro-orbital. Exclusï¿½o de alem, Junior, vitoria e cardio. Colaboraï¿½ï¿½o de Eduardo Ribeiro Mundim.
+. Divsilab - Correï¿½ï¿½o da quebra de sï¿½labas das palavras com 'guin', como:
+  'seguintes' - ERRADO(se-gu-in-tes). Colaboraï¿½ï¿½o de Flï¿½vio Figueiredo  Cardoso;
+. Inclusï¿½o de 'sinantrï¿½pico', Colaboraï¿½ï¿½o de Carlos Eduardo Costa;
+. Exclusï¿½o de 'frustar', 'frustado', Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
+. Inclusï¿½o de: Bicalho, calcinose, secularista, ecogenicidade, gastrojejunal, locraniano, neurotoxoplasmose, radioablaï¿½ï¿½o, videolaringoestroboscopia, videolaringoscopia. Colaboraï¿½ï¿½o Eduardo Mundim;
+. Inclusï¿½o de 'prototipaï¿½ï¿½o', Colaboraï¿½ï¿½o de Vitor Pacheco;
+. Inclusï¿½o do verbo 'juridicizar'. Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
+. Inclusï¿½o de 'avolitivos', 'juridicizï¿½vel', 'juridicizï¿½veis' e 'Pavlov', Joï¿½o Eduardo Strottmann;
+. Correï¿½ï¿½o de 'multiuso' para 'multiï¿½so'. Colaboraï¿½ï¿½o de Joï¿½o Eduardo Strottmann;
+Inclusï¿½o de: bicorno, juncional, hiperandrogenemia, tiazolidinediona,  
+deidroepiandrosterona, insulinemia, antropilï¿½rica e acromegï¿½lica. Colaboraï¿½ï¿½o de Eduardo Ribeiro Mundim;
+. Inclusï¿½o de 800 termos ambientais. Colaboraï¿½ï¿½o de Evandro Andrade da Silva;
+. Inclusï¿½o de 'semipresencial'. Colaboraï¿½ï¿½o de Emerson Borges;
 
 =======================================================
 COMO INSTALAR O VERIFICADOR BRASILEIRO NO BROFFICE.ORG
 =======================================================
 
-Copie os arquivos pt_BR.dic e pt_BR.aff para o diretório <BrOffice.org>
-/share/dict/ooo, onde <BrOffice.org> é o diretório em que o programa 
+Copie os arquivos pt_BR.dic e pt_BR.aff para o diretï¿½rio <BrOffice.org>
+/share/dict/ooo, onde <BrOffice.org> ï¿½ o diretï¿½rio em que o programa 
 foi instalado.
 
-No Windows, normalmente, o caminho é este: 
+No Windows, normalmente, o caminho ï¿½ este: 
 C:\Arquivos de programas\BrOffice.org 2.0\share\dict\ooo, e no  Linux
 /opt/BrOffice.org/share/dict/ooo/.
 
-No mesmo diretório, localize o arquivo dictionary.lst. Abra-o com um
-editor de textos e acrescente a seguinte linha ao final(se não
+No mesmo diretï¿½rio, localize o arquivo dictionary.lst. Abra-o com um
+editor de textos e acrescente a seguinte linha ao final(se nï¿½o
 existir):
 
 DICT pt BR pt_BR
 
-É necessário reiniciar o BrOffice, inclusive o início rápido da versão
+ï¿½ necessï¿½rio reiniciar o BrOffice, inclusive o inï¿½cio rï¿½pido da versï¿½o
 para Windows que fica na barra de tarefas, para que o corretor
 funcione.
 
 ===================
-DÚVIDAS FREQUENTES
+Dï¿½VIDAS FREQUENTES
 ===================
 
-Os arquivos foram copiados mas o Verificador não está funcionando.
-O Verificador Ortográfico não deve estar configurado corretamente,
+Os arquivos foram copiados mas o Verificador nï¿½o estï¿½ funcionando.
+O Verificador Ortogrï¿½fico nï¿½o deve estar configurado corretamente,
 isto pode estar ocorrendo por um dos seguintes motivos:
 
-1- O dicionário provavelmente não está instalado.
+1- O dicionï¿½rio provavelmente nï¿½o estï¿½ instalado.
 
-Para se certificar de que está utilizando o idioma correto confira como
-estão as informações em: Ferramentas >> Opções >>   Configurações de
-Idioma >> Idiomas. O item Ocidental deve apresentar o dicionário
+Para se certificar de que estï¿½ utilizando o idioma correto confira como
+estï¿½o as informaï¿½ï¿½es em: Ferramentas >> Opï¿½ï¿½es >>   Configuraï¿½ï¿½es de
+Idioma >> Idiomas. O item Ocidental deve apresentar o dicionï¿½rio
 selecionado (deve aparecer um logo "Abc" do lado do idioma).
 
-Se não estiver Português (Brasil) mude para esse idioma. Após
+Se nï¿½o estiver Portuguï¿½s (Brasil) mude para esse idioma. Apï¿½s
 configurado clique em 'OK'.
-Feche o BrOffice, inclusive o Iniciador Rápido,  e em seguida reabra-o;
+Feche o BrOffice, inclusive o Iniciador Rï¿½pido,  e em seguida reabra-o;
 
 
-2 - O verificador não está configurado para verificar texto ao digitar.
-Neste caso confira como estão as informações em: 
+2 - O verificador nï¿½o estï¿½ configurado para verificar texto ao digitar.
+Neste caso confira como estï¿½o as informaï¿½ï¿½es em: 
 
-(Até a Versão 3.0.X)
-Ferramentas >> Opções>> Configurações de Idiomas >> Recursos de Verificação
-Ortográfica e, no campo opções deste formulário marque a opção 'Verificar 
+(Atï¿½ a Versï¿½o 3.0.X)
+Ferramentas >> Opï¿½ï¿½es>> Configuraï¿½ï¿½es de Idiomas >> Recursos de Verificaï¿½ï¿½o
+Ortogrï¿½fica e, no campo opï¿½ï¿½es deste formulï¿½rio marque a opï¿½ï¿½o 'Verificar 
 texto ao digitar';
 
-(Versão 3.1 em diante)
-Ferramentas >> Opções >> Configurações de Idiomas >> Recursos para redação e,
-no campo opções deste formulário marque a opção 'Verificar ortografia ao digitar
+(Versï¿½o 3.1 em diante)
+Ferramentas >> Opï¿½ï¿½es >> Configuraï¿½ï¿½es de Idiomas >> Recursos para redaï¿½ï¿½o e,
+no campo opï¿½ï¿½es deste formulï¿½rio marque a opï¿½ï¿½o 'Verificar ortografia ao digitar
 
 
-Novas atualizações estarão disponíveis no site do BrOffice.Org, na
-página do Verificador Ortográfico.
+Novas atualizaï¿½ï¿½es estarï¿½o disponï¿½veis no site do BrOffice.Org, na
+pï¿½gina do Verificador Ortogrï¿½fico.
 
 http://www.openoffice.org.br/?q=verortografico
 
@@ -176,18 +176,18 @@ configured correctly, this may be due to one of the following reasons:
 1- The dictionary is probably not installed.
 
 To make sure that you are using the right language, check the information at
-Ferramentas >> Opções >>  Configurações de Idioma >> Idiomas.
+Ferramentas >> Opï¿½ï¿½es >>  Configuraï¿½ï¿½es de Idioma >> Idiomas.
 The item "Ocidental" must present the selected dictionary (a logo "Abc" should
 appear beside the language).
-If the language selected is not "Português (Brasil)" change to this language.
+If the language selected is not "Portuguï¿½s (Brasil)" change to this language.
 After the configuration is correct, click on 'OK'.
 Close BrOffice and the fast start, and open it afterwards;
 
 2 - The checker is not configured to verify the orthography on typing. For this
 
 problem, check the information at
-"Ferramentas >> Opções >> Configurações de Idiomas >> Recursos de Verificação Ortográfica"
-and, in the field "Opções" of this form, check the option ''Verificar texto ao digitar';
+"Ferramentas >> Opï¿½ï¿½es >> Configuraï¿½ï¿½es de Idiomas >> Recursos de Verificaï¿½ï¿½o Ortogrï¿½fica"
+and, in the field "Opï¿½ï¿½es" of this form, check the option ''Verificar texto ao digitar';
 
 New updates will be available at the BrOffice.Org website, on the page of the
 Orthography Checker.

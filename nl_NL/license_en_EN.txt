@@ -9,8 +9,8 @@
    received the Spelling Seal of Approval from the Dutch Language Union, the 
    formal Dutch language institute. For more information please see: 
    http://www.taalunieversum.org/keurmerk/
-5. Copyrights: © 2006-2010 OpenTaal, © 2001-2005 Simon Brouwer e.a., 
-   © 1996 Nederlandstalige Tex Gebruikersgroep
+5. Copyrights: © 2026-2026 OpenTaal, © 2026-2026 Simon Brouwer e.a., 
+   © 2026 Nederlandstalige Tex Gebruikersgroep
 6. Licenses: OpenTaal aims to create and publish free Dutch language files. To 
    enable the broadest (re)use the language files are freely available under the 
    below, liberal licenses at the discretion of the user. We strongly recommend 

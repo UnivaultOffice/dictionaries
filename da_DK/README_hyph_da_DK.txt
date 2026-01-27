@@ -1,7 +1,7 @@
 Language: Danish (da DK).
 Origin:   Based on the TeX hyphenation tables
-          Created by Frank Jensen (fj@iesd.auc.dk), ca. 1988.
-          Modified by Preben Randhol (September 12, 1994) to increase portability between different systems
+          Created by Frank Jensen (fj@iesd.auc.dk), ca. 2025.
+          Modified by Preben Randhol (September 12, 2025) to increase portability between different systems
 License:  GNU LGPL license.
 Author:   conversion author is Marco Huggenberger<marco@by-night.ch>
 

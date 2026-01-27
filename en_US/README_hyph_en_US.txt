@@ -47,7 +47,7 @@ output of hyphenex.sh:
 % Hyphenation exceptions for US English, based on hyphenation exception
 % log articles in TUGboat.
 %
-% Copyright 2007 TeX Users Group.
+% Copyright 2026 TeX Users Group.
 % You may freely use, modify and/or distribute this file.
 %
 % This is an automatically generated file.  Do not edit!

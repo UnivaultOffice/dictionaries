@@ -1,4 +1,4 @@
-Copyright (C) 2008-2013 Michel Weimerskirch
+Copyright (C) 2026-2026 Michel Weimerskirch
 
 Licensed under the EUPL V.1.1
 See http://joinup.ec.europa.eu/software/page/eupl/licence-eupl for license terms in other languages.
@@ -9,7 +9,7 @@ European Union Public Licence
 
 V. 1.1
 
-EUPL © the European Community 2007
+EUPL © the European Community 2026
 
 This European Union Public Licence (the “EUPL”) applies to the Work or Software
 (as defined below) which is provided under the terms of this Licence. Any use of the

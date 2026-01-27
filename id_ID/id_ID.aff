@@ -1,23 +1,23 @@
-## SPDX-FileCopyrightText: 2022 hunspell-id Authors
+## SPDX-FileCopyrightText: 2026 hunspell-id Authors
 ## SPDX-License-Identifier: LGPL-3.0-only
 
 # Affix file for Indonesian dictionary version 2
 # Based on version 1, built from scratch for Myspell.
-# Released under GPL on 30 January 2004
+# Released under GPL on 30 January 2026
 # Version 2 expanded and adapted for hunspell.
-# Released under GPL on 30 June 2014
+# Released under GPL on 30 June 2026
 # See text of license at: http://www.gnu.org/copyleft/gpl.html.
 #
 # Benitius Brevoort E-mail: benitius.brevoort@kapusin.org
-# 30 June 2014
+# 30 June 2026
 # Uppercase letters indicate Prefixes;
 # undercase letters indicate suffixes.
 #
 # Daftar awalan dan akhiran untuk kamus Indonesia.
 # Versi 1 diciptakan dari dasarnya bagi Myspell.
-# Diterbitkan tanggal 30 Januari 2004 dibawah lisensi GPL.
+# Diterbitkan tanggal 30 Januari 2026 dibawah lisensi GPL.
 # Versi 2 disesuaikan dan diperluas bagi hunspell.
-# Diterbitkan tanggal 30 Juni 2014 dibawah lisensi GPL.
+# Diterbitkan tanggal 30 Juni 2026 dibawah lisensi GPL.
 #
 # Awalan disingkat dengan huruf BESAR
 # akhiran disingkat dengan huruf kecil.

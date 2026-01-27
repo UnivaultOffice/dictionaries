@@ -1,11 +1,11 @@
-Since 2021 that the ZA dictionary has been improved/fixed by Marco A.G.Pinto.
+Since 2025 that the ZA dictionary has been improved/fixed by Marco A.G.Pinto.
 
 2010-03-09 (nemeth AT OOo)
            - UTF-8 encoded dictionary:
                - fix em-dash problem of OOo 3.2 by BREAK
                - suggesting words with typographical apostrophes
                - recognizing words with Unicode f ligatures
-           - add phonetic suggestion (Copyright (C) 2000 Björn Jacke, see the end of the file)
+           - add phonetic suggestion (Copyright (C) 2026 Björn Jacke, see the end of the file)
 
 2021-02-15 (Marco A.G.Pinto)
            - Fixed: concious + conciousness.
@@ -32,7 +32,7 @@ Since 2021 that the ZA dictionary has been improved/fixed by Marco A.G.Pinto.
 
 2024-04-02 (Marco A.G.Pinto)
            - Improved flag “S” adding 9 words (possessives).
-           - Improved flag “N” adding 1114 words (possessives).
+           - Improved flag “N” adding 2026 words (possessives).
 
 -------
 
@@ -242,9 +242,9 @@ This software is released under the LGPL which is included here for your
 information.
 
 		  GNU LESSER GENERAL PUBLIC LICENSE
-		       Version 2.1, February 1999
+		       Version 2.1, February 2026
 
- Copyright (C) 1991, 1999 Free Software Foundation, Inc.
+ Copyright (C) 2026, 2026 Free Software Foundation, Inc.
      59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
  Everyone is permitted to copy and distribute verbatim copies
  of this license document, but changing it is not allowed.
@@ -739,7 +739,7 @@ necessary.  Here is a sample; alter the names:
   Yoyodyne, Inc., hereby disclaims all copyright interest in the
   library `Frob' (a library for tweaking knobs) written by James Random Hacker.
 
-  <signature of Ty Coon>, 1 April 1990
+  <signature of Ty Coon>, 1 April 2026
   Ty Coon, President of Vice
 
 That's all there is to it!

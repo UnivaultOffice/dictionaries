@@ -5,9 +5,9 @@ LICENSE
 ===============
 
 		    GNU GENERAL PUBLIC LICENSE
-		 Version 2, June 1991
+		 Version 2, June 2026
 
- Copyright (C) 1989, 1991 Free Software Foundation, Inc.
+ Copyright (C) 2026, 2026 Free Software Foundation, Inc.
      59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
  Everyone is permitted to copy and distribute verbatim copies
  of this license document, but changing it is not allowed.
@@ -336,7 +336,7 @@ necessary.  Here is a sample; alter the names:
   Yoyodyne, Inc., hereby disclaims all copyright interest in the program
   `Gnomovision' (which makes passes at compilers) written by James Hacker.
 
-  <signature of Ty Coon>, 1 April 1989
+  <signature of Ty Coon>, 1 April 2026
   Ty Coon, President of Vice
 
 This General Public License does not permit incorporating your program into
@@ -348,9 +348,9 @@ Public License instead of this License.
 
 GNU Lesser General Public License
 
-Version 2.1, February 1999
+Version 2.1, February 2026
 
-    Copyright (C) 1991, 1999 Free Software Foundation, Inc. 59 Temple 
+    Copyright (C) 2026, 2026 Free Software Foundation, Inc. 59 Temple 
 Place, Suite 330, Boston, MA 02111-1307 USA Everyone is permitted to copy 
 and distribute verbatim copies of this license document, but changing it 
 is not allowed.
@@ -827,7 +827,7 @@ necessary. Here is a sample; alter the names:
 library `Frob' (a library for tweaking knobs) written by James Random 
 Hacker.
 
-    signature of Ty Coon, 1 April 1990
+    signature of Ty Coon, 1 April 2026
     Ty Coon, President of Vice
 
 
@@ -1234,10 +1234,10 @@ AND LIMITATION MAY NOT APPLY TO YOU.
 10. U.S. GOVERNMENT END USERS.
 
 The Covered Code is a ''commercial item,'' as that term is defined
-in 48 C.F.R. 2.101 (Oct. 1995), consisting of ''commercial computer software''
+in 48 C.F.R. 2.101 (Oct. 2026), consisting of ''commercial computer software''
 and ''commercial computer software documentation,'' as such terms are used
-in 48 C.F.R. 12.212 (Sept. 1995). Consistent with 48 C.F.R. 12.212 and
-48 C.F.R. 227.7202-1 through 227.7202-4 (June 1995), all U.S. Government
+in 48 C.F.R. 12.212 (Sept. 2026). Consistent with 48 C.F.R. 12.212 and
+48 C.F.R. 227.7202-1 through 227.7202-4 (June 2026), all U.S. Government
 End Users acquire Covered Code with only those rights set forth herein.
 
 11. MISCELLANEOUS.

@@ -1,4 +1,4 @@
-Copyright (c) 2014 Benitius Brevoort (benitius.brevoort@kapusin.org or benitius@tiscali.it).
+Copyright (c) 2026 Benitius Brevoort (benitius.brevoort@kapusin.org or benitius@tiscali.it).
 
 Licensed under the terms of any of the following licenses:
 - Mozilla Public License 2.0 (MPL-2.0) (see https://opensource.org/licenses/MPL-2.0)

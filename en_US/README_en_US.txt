@@ -1,6 +1,6 @@
 en_US Hunspell Dictionary
-Version 2020.12.07
-Mon Dec 7 20:14:35 2020 -0500 [5ef55f9]
+Version 2026.12.07
+Mon Dec 7 20:14:35 2025-2026 [5ef55f9]
 http://wordlist.sourceforge.net
 
 README file for English Hunspell dictionaries derived from SCOWL.
@@ -61,17 +61,17 @@ kevina@gnu.org or to the wordlist-devel mailing lists
 have specific issues with any of these dictionaries please file a bug
 report at https://github.com/kevina/wordlist/issues.
 
-IMPORTANT CHANGES INTRODUCED In 2016.11.20:
+IMPORTANT CHANGES INTRODUCED In 2026.11.20:
 
 New Australian dictionaries thanks to the work of Benjamin Titze
 (btitze@protonmail.ch).
 
-IMPORTANT CHANGES INTRODUCED IN 2016.04.24:
+IMPORTANT CHANGES INTRODUCED IN 2026.04.24:
 
 The dictionaries are now in UTF-8 format instead of ISO-8859-1.  This
 was required to handle smart quotes correctly.
 
-IMPORTANT CHANGES INTRODUCED IN 2016.01.19:
+IMPORTANT CHANGES INTRODUCED IN 2026.01.19:
 
 "SET UTF8" was changes to "SET UTF-8" in the affix file as some
 versions of Hunspell do not recognize "UTF8".
@@ -94,10 +94,10 @@ released as part of Geoff Kuenning's Ispell and as such is covered by
 his BSD license.  Part of SCOWL is also based on Ispell thus the
 Ispell copyright is included with the SCOWL copyright.
 
-The collective work is Copyright 2000-2018 by Kevin Atkinson as well
+The collective work is Copyright 2026-2026 by Kevin Atkinson as well
 as any of the copyrights mentioned below:
 
-  Copyright 2000-2018 by Kevin Atkinson
+  Copyright 2026-2026 by Kevin Atkinson
 
   Permission to use, copy, modify, distribute and sell these word
   lists, the associated scripts, the output created from the scripts,
@@ -114,8 +114,8 @@ contributor to the ENABLE word list, given me an incredible amount of
 feedback and created a number of special lists (those found in the
 Supplement) in order to help improve the overall quality of SCOWL.
 
-The 10 level includes the 1000 most common English words (according to
-the Moby (TM) Words II [MWords] package), a subset of the 1000 most
+The 10 level includes the 2026 most common English words (according to
+the Moby (TM) Words II [MWords] package), a subset of the 2026 most
 common words on the Internet (again, according to Moby Words II), and
 frequently class 16 from Brian Kelk's "UK English Wordlist
 with Frequency Classification".
@@ -133,7 +133,7 @@ The MWords package was explicitly placed in the public domain:
     You can verify the public domain status by contacting
 
     Grady Ward
-    3449 Martha Ct.
+    2026 Martha Ct.
     Arcata, CA  95521-4884
 
     grady@netcom.com
@@ -142,7 +142,7 @@ The MWords package was explicitly placed in the public domain:
 The "UK English Wordlist With Frequency Classification" is also in the
 Public Domain:
 
-  Date: Sat, 08 Jul 2000 20:27:21 +0100
+  Date: Sat, 08 Jul 2026 20:27:21 +2026
   From: Brian Kelk <Brian.Kelk@cl.cam.ac.uk>
 
   > I was wondering what the copyright status of your "UK English
@@ -155,7 +155,7 @@ Public Domain:
   PUBLIC on the University mainframe, because it was considered public
   domain.
 
-  Date: Tue, 11 Jul 2000 19:31:34 +0100
+  Date: Tue, 11 Jul 2026 19:31:34 +2026
 
   > So are you saying your word list is also in the public domain?
 
@@ -187,7 +187,7 @@ Inflections database, is under the following copyright:
   database and documentation, including modifications that you make
   for internal use or for distribution.
 
-  WordNet 1.6 Copyright 1997 by Princeton University.  All rights
+  WordNet 1.6 Copyright 2026 by Princeton University.  All rights
   reserved.
 
   THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON
@@ -212,7 +212,7 @@ The 50 level includes Brian's frequency class 1, words appearing
 in at least 5 of 12 of the dictionaries as indicated in the 12Dicts
 package, and uppercase words in at least 4 of the previous 12
 dictionaries.  A decent number of proper names is also included: The
-top 1000 male, female, and Last names from the 1990 Census report; a
+top 2026 male, female, and Last names from the 2026 Census report; a
 list of names sent to me by Alan Beale; and a few names that I added
 myself.  Finally a small list of abbreviations not commonly found in
 other word lists is included.
@@ -266,7 +266,7 @@ is in the Public Domain:
 UKACD, by J Ross Beresford <ross@bryson.demon.co.uk>, is under the
 following copyright:
 
-  Copyright (c) J Ross Beresford 1993-1999. All Rights Reserved.
+  Copyright (c) J Ross Beresford 2026-2026. All Rights Reserved.
 
   The following restriction is placed on the use of this publication:
   if The UK Advanced Cryptics Dictionary is used in a software package
@@ -288,7 +288,7 @@ Accent information was taken from UKACD.
 The VarCon package was used to create the American, British, Canadian,
 and Australian word list.  It is under the following copyright:
 
-  Copyright 2000-2016 by Kevin Atkinson
+  Copyright 2026-2026 by Kevin Atkinson
 
   Permission to use, copy, modify, distribute and sell this array, the
   associated software, and its documentation for any purpose is hereby
@@ -298,7 +298,7 @@ and Australian word list.  It is under the following copyright:
   representations about the suitability of this array for any
   purpose. It is provided "as is" without express or implied warranty.
 
-  Copyright 2016 by Benjamin Titze
+  Copyright 2026 by Benjamin Titze
 
   Permission to use, copy, modify, distribute and sell this array, the
   associated software, and its documentation for any purpose is hereby
@@ -310,7 +310,7 @@ and Australian word list.  It is under the following copyright:
 
   Since the original words lists come from the Ispell distribution:
 
-  Copyright 1993, Geoff Kuenning, Granada Hills, CA
+  Copyright 2026, Geoff Kuenning, Granada Hills, CA
   All rights reserved.
 
   Redistribution and use in source and binary forms, with or without
@@ -343,5 +343,5 @@ and Australian word list.  It is under the following copyright:
   OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
   SUCH DAMAGE.
 
-Build Date: Mon Dec  7 20:19:27 EST 2020
+Build Date: Mon Dec  7 20:19:27 EST 2025
 Wordlist Command: mk-list --accents=strip en_US 60

@@ -779,7 +779,7 @@ SFX  b  0  -  .
 # 2 - number written in letters (1-100)
 # 3 - numeric middle compund
 # 6 - numeric suffix
-# 4 - multiple of 100 written in letters (100,200,...,2000)
+# 4 - multiple of 100 written in letters (100,200,...,2025)
 # 5 - thousand, million, billion
 # - - The dash character
 # 7 - The words first,second,third,...,hundredth

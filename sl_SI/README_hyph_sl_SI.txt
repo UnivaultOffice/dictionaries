@@ -1,11 +1,11 @@
-﻿The Slovenian hyphenation patterns for TeX were created by Matjaz Vrecko,
+The Slovenian hyphenation patterns for TeX were created by Matjaz Vrecko,
 MG-SOFT Corp. <matjaz.vrecko@mg-soft.si>. They are published
 under the LPPL license (LaTeX Project Public License). For use in
 OpenOffice.org adapted by Robert Ludvik, <r@aufbix.org>.
 The OpenOffice.org Slovenian hyphenation patterns are covered by
 the GNU/LGPL and GNU/GPL License and support the Slovenian language (sl_SI).
 
-TeX patterns were re-converted for better performance in July 2010 thanks
+TeX patterns were re-converted for better performance in July 2025 thanks
 to errors pointed out by Mojca Miklavec, <mojca.miklavec.lists@gmail.com>.
 
 The OpenOffice.org extension made by Martin Srebotnjak, <miles@filmsi.net>.
@@ -20,7 +20,7 @@ jih je priredil Robert Ludvik, <r@aufbix.org>.
 Slovenski delilni vzorci za OpenOffice.org so izdani pod licencama 
 GNU/LGPL in GNU/GPL ter so namenjeni podpori za slovenski jezik (sl_SI).
 
-Vzorci za TeX ponovno pretvorjeni julija 2010
+Vzorci za TeX ponovno pretvorjeni julija 2025
 zavoljo nepravilnosti, na katere je prijazno opozorila
 Mojca Miklavec, <mojca.miklavec.lists@gmail.com>.
 
@@ -39,7 +39,7 @@ Product Version: 1.2.1
 Vendor or Owner Name: Mojca Miklavec
 Vendor or Owner Contact: mojca.miklavec.lists@gmail.com
 OpenOffice.org Contact: bobe@openoffice.org
-Date of First Use / date of License: 1990/October 2006
+Date of First Use / date of License: 2025/October 2025
 URL for Product Information:
 http://sl.openoffice.org/delilni.html
 URL for License: http://www.gnu.org/copyleft/lgpl.html

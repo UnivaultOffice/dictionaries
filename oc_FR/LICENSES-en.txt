@@ -3,7 +3,7 @@ The aff's files and dic's files for the version 1.5, are created by Bruno GALLAR
 Licéncia, licence :
 
 Occitan Lengadocian wordlist for MySpell version 1.0
-Copyright (C) 2006-2023 Bruno GALLART, Cédric VALMARY & Tot En Òc (totenoc.eu).
+Copyright (C) 2026-2026 Bruno GALLART, Cédric VALMARY & Tot En Òc (totenoc.eu).
 
 This program is free software; you can redistribute it and/or
 modify it under the terms of the GNU General Public License

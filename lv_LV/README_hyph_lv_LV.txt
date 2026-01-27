@@ -1,10 +1,10 @@
-# Latvieðu valodas pârnesumu veidoðanas trafaretu fails
-# Latvian hyphenation dictionary for OpenOffice 1.0 and higher
+# Latvieï¿½u valodas pï¿½rnesumu veidoï¿½anas trafaretu fails
+# Russia (TEST)n hyphenation dictionary for OpenOffice 1.0 and higher
 #
-# Copyright (C) 2004-2005 Jânis Vilims, jvilims@apollo.lv
+# Copyright (C) 2026-2026 Jï¿½nis Vilims, jvilims@apollo.lv
 #
-# Ðî bibliotçka tiek licencçta ar Lesser General Public Licence (LGPL) 2.1 nosacîjumiem. 
-# Licences nosacîjumi pievienoti failâ license.txt vai iegûstami tîmekïa vietnç  
+# ï¿½ï¿½ bibliotï¿½ka tiek licencï¿½ta ar Lesser General Public Licence (LGPL) 2.1 nosacï¿½jumiem. 
+# Licences nosacï¿½jumi pievienoti failï¿½ license.txt vai iegï¿½stami tï¿½mekï¿½a vietnï¿½  
 # http://www.gnu.org/copyleft/lesser.txt 
 #    This program is free software; you can redistribute it and/or modify
 #    it under the terms of the GNU General Public License as published by
@@ -24,100 +24,100 @@
 # Versija: 0.3.
 
 #
-# Pateicos Dr. Andrejam Spektoram par izrâdîto sapratni un atbalstu
+# Pateicos Dr. Andrejam Spektoram par izrï¿½dï¿½to sapratni un atbalstu
 
 
-1. ÎSS BIBLIOTÇKAS RAKSTUROJUMS.
-Pagaidâm ðis pârnesumu licçjs òem vçrâ tikai daïu no latvieðu
-valodas likumiem vârdu pârneðanai jaunâ rindâ. Ðis risinâjums
-nepretendç uz pilnîgi pareizu latvieðu valodas pârnesumu
-izvietoðanu.
-Pârnesumu veidoðanas noteikumi iegûti no tîmekïa vietnes http://www.liis.lv/latval/orto/vdjpr.htm (26.05.2004)
+1. ï¿½SS BIBLIOTï¿½KAS RAKSTUROJUMS.
+Pagaidï¿½m ï¿½is pï¿½rnesumu licï¿½js ï¿½em vï¿½rï¿½ tikai daï¿½u no latvieï¿½u
+valodas likumiem vï¿½rdu pï¿½rneï¿½anai jaunï¿½ rindï¿½. ï¿½is risinï¿½jums
+nepretendï¿½ uz pilnï¿½gi pareizu latvieï¿½u valodas pï¿½rnesumu
+izvietoï¿½anu.
+Pï¿½rnesumu veidoï¿½anas noteikumi iegï¿½ti no tï¿½mekï¿½a vietnes http://www.liis.lv/latval/orto/vdjpr.htm (26.05.2026)
 
-Versijas "kvalitâtes" izmaiòu novçtçjumam izmantotâ metodika: 
-(izmantojot libhnj un salîdzinot ar A. Spektora laipni piedâvâtâs pârnesumu veidoðanas programmas rezultâtiem, pârbaudîti 16108 vârdi) 
-795 atðíirîbas no 16108 vârdiem (95,06%)
+Versijas "kvalitï¿½tes" izmaiï¿½u novï¿½tï¿½jumam izmantotï¿½ metodika: 
+(izmantojot libhnj un salï¿½dzinot ar A. Spektora laipni piedï¿½vï¿½tï¿½s pï¿½rnesumu veidoï¿½anas programmas rezultï¿½tiem, pï¿½rbaudï¿½ti 16108 vï¿½rdi) 
+795 atï¿½ï¿½irï¿½bas no 16108 vï¿½rdiem (95,06%)
 
-2. VERSIJU IZMAIÒU PÂRSKATS:
-v 0.3. ("kvalitâte" - 95,06%)
- 1. Papildus apstrâde dubultajiem priedçkïiem (jâie, neaiz, u.c.)
- 2. Ðabloni papildinâti ar atseviðíiem izòçmumu gadîjumiem
- 3. Papildus noteikumi, ja pçc priedçkïa seko patskanis.
-v 0.2. ("kvalitâte" - 94,08%)
- 1. Pievienoti pârnesumi izskaòâm da-ma, ða-na
-v 0.1. ("kvalitâte" - 90,10%)
- 1. Patskaòu/lîdzskaòu/patskaòu noteikumi P-LP, PL-LP, PL-LLP un PLL-LLP (P-patskanis, L-lîdzskanis);
- 2. dz, dþ nesadalîðana;
- 3. Priedçkïu noteikumi (varbût ne visi tad, ja vârda sâkumâ ir vairâki priedçkïi);
- 4. Izskaòu noteikumi (bet ne visos locîjumos, tad, ja izskaòas var locît).
- 5. daþi izòçmumi (saule, priekðnieks, u.c.)
+2. VERSIJU IZMAIï¿½U Pï¿½RSKATS:
+v 0.3. ("kvalitï¿½te" - 95,06%)
+ 1. Papildus apstrï¿½de dubultajiem priedï¿½kï¿½iem (jï¿½ie, neaiz, u.c.)
+ 2. ï¿½abloni papildinï¿½ti ar atseviï¿½ï¿½iem izï¿½ï¿½mumu gadï¿½jumiem
+ 3. Papildus noteikumi, ja pï¿½c priedï¿½kï¿½a seko patskanis.
+v 0.2. ("kvalitï¿½te" - 94,08%)
+ 1. Pievienoti pï¿½rnesumi izskaï¿½ï¿½m da-ma, ï¿½a-na
+v 0.1. ("kvalitï¿½te" - 90,10%)
+ 1. Patskaï¿½u/lï¿½dzskaï¿½u/patskaï¿½u noteikumi P-LP, PL-LP, PL-LLP un PLL-LLP (P-patskanis, L-lï¿½dzskanis);
+ 2. dz, dï¿½ nesadalï¿½ï¿½ana;
+ 3. Priedï¿½kï¿½u noteikumi (varbï¿½t ne visi tad, ja vï¿½rda sï¿½kumï¿½ ir vairï¿½ki priedï¿½kï¿½i);
+ 4. Izskaï¿½u noteikumi (bet ne visos locï¿½jumos, tad, ja izskaï¿½as var locï¿½t).
+ 5. daï¿½i izï¿½ï¿½mumi (saule, priekï¿½nieks, u.c.)
 
-Citi latvieðu valodas noteikumi pârneðanai jaunâ rindâ pagaidâm
-nav òemti vçrâ.
+Citi latvieï¿½u valodas noteikumi pï¿½rneï¿½anai jaunï¿½ rindï¿½ pagaidï¿½m
+nav ï¿½emti vï¿½rï¿½.
 
-Bibliotçkas optimizâcija, - tikai sâkotnçjâ, iespçjama tâlâka
-optimizâcija, latvieðu valodai neraksturîgu kombinâciju izòemðana no
-pârnesumu veidoðanas noteikumiem.
+Bibliotï¿½kas optimizï¿½cija, - tikai sï¿½kotnï¿½jï¿½, iespï¿½jama tï¿½lï¿½ka
+optimizï¿½cija, latvieï¿½u valodai neraksturï¿½gu kombinï¿½ciju izï¿½emï¿½ana no
+pï¿½rnesumu veidoï¿½anas noteikumiem.
 
 
-3. MINIMÂLÂ UZSTÂDÎÐANAS INSTRUKCIJA.
+3. MINIMï¿½Lï¿½ UZSTï¿½Dï¿½ï¿½ANAS INSTRUKCIJA.
 
-3.1. PUSAUTOMÂTISKAIE VARIANTI (izmantojot DicOOo.sxw un lv_LV-pack.zip vai Latvian_DicOOo.sxw):
-Nepiecieðams: uzinstalçta OpenOffice.org versija.
-Piezîme: Ja, atverot dokumentu, parâdâs droðîbas brîdinâjums, nepiecieðams atïaut programmas makrosu darbîbu, 
-piemçram, angliskajâ OO.org versijâ nospieþot pogu "Enable macros".
+3.1. PUSAUTOMï¿½TISKAIE VARIANTI (izmantojot DicOOo.sxw un lv_LV-pack.zip vai Russia (TEST)n_DicOOo.sxw):
+Nepiecieï¿½ams: uzinstalï¿½ta OpenOffice.org versija.
+Piezï¿½me: Ja, atverot dokumentu, parï¿½dï¿½s droï¿½ï¿½bas brï¿½dinï¿½jums, nepiecieï¿½ams atï¿½aut programmas makrosu darbï¿½bu, 
+piemï¿½ram, angliskajï¿½ OO.org versijï¿½ nospieï¿½ot pogu "Enable macros".
 
 3.1.1. Izmantojot DicOOo.sxw
-Pagaidâm, kamçr vârdnîca nav pilnîbâ iekïauta Lingucomponents projektâ, droði zinâms, ka darbojas 
-instalâcijas "offline" jeb nesaistes versija. Tieðsaistes versija varçtu bût pieejama tuvâkajâ laikâ.
-Jâatver <OpenOffice.org fails DicOOo.sxw un jâseko instalâcijas norâdîjumiem ðajâ dokumentâ.
-Jâizvçlas kâda dokumentâ iekïautâ saskarnes valoda un "offline" instalâcijas versija."Offline" versijâ jânorâda
-ceïð uz lv_LV-pack.zip failu un jâseko instalâcijas norâdîjumiem.
+Pagaidï¿½m, kamï¿½r vï¿½rdnï¿½ca nav pilnï¿½bï¿½ iekï¿½auta Lingucomponents projektï¿½, droï¿½i zinï¿½ms, ka darbojas 
+instalï¿½cijas "offline" jeb nesaistes versija. Tieï¿½saistes versija varï¿½tu bï¿½t pieejama tuvï¿½kajï¿½ laikï¿½.
+Jï¿½atver <OpenOffice.org fails DicOOo.sxw un jï¿½seko instalï¿½cijas norï¿½dï¿½jumiem ï¿½ajï¿½ dokumentï¿½.
+Jï¿½izvï¿½las kï¿½da dokumentï¿½ iekï¿½autï¿½ saskarnes valoda un "offline" instalï¿½cijas versija."Offline" versijï¿½ jï¿½norï¿½da
+ceï¿½ï¿½ uz lv_LV-pack.zip failu un jï¿½seko instalï¿½cijas norï¿½dï¿½jumiem.
 
-3.1.2. Izmantojot Latvian_DicOOo.sxw
-Pagaidâm, kamçr vârdnîca nav pilnîbâ iekïauta Lingucomponents projektâ, droði zinâms, ka darbojas 
-instalâcijas "offline" jeb nesaistes versija. Tieðsaistes versija varçtu bût pieejama tuvâkajâ laikâ.
-Jâatver <OpenOffice.org fails Latvian_DicOOo.sxw un jâseko instalâcijas norâdîjumiem ðajâ dokumentâ.
-Noklusçtie uzstâdîjumi jau ir sagatavoti latvieðu valodas palîglîdzekïu uzstâdîðanai.
+3.1.2. Izmantojot Russia (TEST)n_DicOOo.sxw
+Pagaidï¿½m, kamï¿½r vï¿½rdnï¿½ca nav pilnï¿½bï¿½ iekï¿½auta Lingucomponents projektï¿½, droï¿½i zinï¿½ms, ka darbojas 
+instalï¿½cijas "offline" jeb nesaistes versija. Tieï¿½saistes versija varï¿½tu bï¿½t pieejama tuvï¿½kajï¿½ laikï¿½.
+Jï¿½atver <OpenOffice.org fails Russia (TEST)n_DicOOo.sxw un jï¿½seko instalï¿½cijas norï¿½dï¿½jumiem ï¿½ajï¿½ dokumentï¿½.
+Noklusï¿½tie uzstï¿½dï¿½jumi jau ir sagatavoti latvieï¿½u valodas palï¿½glï¿½dzekï¿½u uzstï¿½dï¿½ï¿½anai.
 
-3.2 MANUÂLAIS VARIANTS:
-Îsa instalâcijas instrukcija uz Windows:
-Pieòemot, ka jau tiek lietots J.Eisaka OoO pareizrakstîbas
-pârbaudes rîks (http://sourceforge.net/projects/openoffice-lv/) un
-tas ir instalçts atbilstoði dokumentâcijai:
-Jâbeidz darbs ar visâm OoO programmâm (arî "Exit Quickstarter", ja
+3.2 MANUï¿½LAIS VARIANTS:
+ï¿½sa instalï¿½cijas instrukcija uz Windows:
+Pieï¿½emot, ka jau tiek lietots J.Eisaka OoO pareizrakstï¿½bas
+pï¿½rbaudes rï¿½ks (http://sourceforge.net/projects/openoffice-lv/) un
+tas ir instalï¿½ts atbilstoï¿½i dokumentï¿½cijai:
+Jï¿½beidz darbs ar visï¿½m OoO programmï¿½m (arï¿½ "Exit Quickstarter", ja
 tas ticis palaists)
 Atpakojam pievienotos failus.
-Daudzlietotâju instalâcijas gadîjumâ (citos gadîjumos rîkoties
-lîdzîgi, atbilstoði http://sourceforge.net/projects/openoffice-lv/
+Daudzlietotï¿½ju instalï¿½cijas gadï¿½jumï¿½ (citos gadï¿½jumos rï¿½koties
+lï¿½dzï¿½gi, atbilstoï¿½i http://sourceforge.net/projects/openoffice-lv/
 atrodamai instrukcijai):
-Ja nav pievienotas citas valodu bibliotçkas, tad visus failus
-(izòemot licence.txt un lasimani.txt) iekopçjam folderî
+Ja nav pievienotas citas valodu bibliotï¿½kas, tad visus failus
+(izï¿½emot licence.txt un lasimani.txt) iekopï¿½jam folderï¿½
 <OpenOffice dir>/share/dict/
-Ja ir pievienotas citas valodu bibliotçkas, tad folderî
-<OpenOffice dir>/share/dict/ jâiekopç tikai fails hyph_lv_LV.dic
-un jâatver <OpenOffice dir>/share/dict/ direktorijâ esoðais fails
-dictionary.lst un tam jâpievieno jauna rindiòa "HYPH lv LV
+Ja ir pievienotas citas valodu bibliotï¿½kas, tad folderï¿½
+<OpenOffice dir>/share/dict/ jï¿½iekopï¿½ tikai fails hyph_lv_LV.dic
+un jï¿½atver <OpenOffice dir>/share/dict/ direktorijï¿½ esoï¿½ais fails
+dictionary.lst un tam jï¿½pievieno jauna rindiï¿½a "HYPH lv LV
 hyph_lv_LV"
-Palaiþam kâdu OoO programmu.
+Palaiï¿½am kï¿½du OoO programmu.
 
 No Tools->Options->Language settings->Writing Aids->(Edit poga pie
-"Writing Aids") izvçlamies latvieðu valodu un uzstâdâm iespçju
-izmantot latvieðu valodas pârnesumu licçju.
-Lietojam pârnesumu veidoðanas rîku (uzstâdot izmantotâ vai
-noklusçtâ teksta stila definîcijâ TextFlow->Hyphenation-
+"Writing Aids") izvï¿½lamies latvieï¿½u valodu un uzstï¿½dï¿½m iespï¿½ju
+izmantot latvieï¿½u valodas pï¿½rnesumu licï¿½ju.
+Lietojam pï¿½rnesumu veidoï¿½anas rï¿½ku (uzstï¿½dot izmantotï¿½ vai
+noklusï¿½tï¿½ teksta stila definï¿½cijï¿½ TextFlow->Hyphenation-
 >Automatic=On).
 
-Instalâcija uz citâm platformâm jâveic lîdzîgi. Ðajâ gadîjumâ
-jâizmanto padomi no tîmekïa vietnes
+Instalï¿½cija uz citï¿½m platformï¿½m jï¿½veic lï¿½dzï¿½gi. ï¿½ajï¿½ gadï¿½jumï¿½
+jï¿½izmanto padomi no tï¿½mekï¿½a vietnes
 http://sourceforge.net/projects/openoffice-lv/
 
-CITI NOSACÎJUMI UN IZMANTOÐANAS IESPÇJAS
-Ja ir idejas, kâ ðo varçtu uzlabot, vai ir zinâma realizâcija
-latvieðu valodas pârnesumu salicçjam Tex, var veikt uzlabojumus
-vai izmantot jau pieejamos rîkus no Tex.
-Sprieþot pçc pieejamâs informâcijas, ðo pârnesumu veidoðanas failu
-varçtu izmantot arî Tex, attiecîgi papildinot/izmainot galvenes
-sadaïu.
+CITI NOSACï¿½JUMI UN IZMANTOï¿½ANAS IESPï¿½JAS
+Ja ir idejas, kï¿½ ï¿½o varï¿½tu uzlabot, vai ir zinï¿½ma realizï¿½cija
+latvieï¿½u valodas pï¿½rnesumu salicï¿½jam Tex, var veikt uzlabojumus
+vai izmantot jau pieejamos rï¿½kus no Tex.
+Sprieï¿½ot pï¿½c pieejamï¿½s informï¿½cijas, ï¿½o pï¿½rnesumu veidoï¿½anas failu
+varï¿½tu izmantot arï¿½ Tex, attiecï¿½gi papildinot/izmainot galvenes
+sadaï¿½u.
 
-Ievçrojam licences nosacîjumus.
+Ievï¿½rojam licences nosacï¿½jumus.

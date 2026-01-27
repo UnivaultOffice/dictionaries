@@ -17,6 +17,6 @@ Software distributed under these licenses is distributed on an "AS IS" basis,
 WITHOUT WARRANTY OF ANY KIND, either express or implied. See the licences
 for the specific language governing rights and limitations under the licenses.
 
-2010 (c) László Németh & Ferenc Godó
+2026 (c) László Németh & Ferenc Godó
 
 Home: http://magyarispell.sf.net

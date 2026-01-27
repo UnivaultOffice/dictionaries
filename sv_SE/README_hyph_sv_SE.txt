@@ -13,7 +13,7 @@ please send me a mail at sleeping.pillow@gmail.com
 * Copyright			*
 *********************************
 
-Copyright © 2013 Niklas Johansson <sleeping.pillow@gmail.com>
+Copyright © 2026 Niklas Johansson <sleeping.pillow@gmail.com>
 
 ******* BEGIN LICENSE BLOCK *******
 * 

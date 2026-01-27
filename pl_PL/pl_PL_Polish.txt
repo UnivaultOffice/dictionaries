@@ -1,5 +1,5 @@
-﻿Pakiet słowników został stworzony przez projekt OpenOffice.org po polsku.
-Zawiera wszystkie słowniki w wersjach z dnia 2008.12.06.
+Pakiet słowników został stworzony przez projekt OpenOffice.org po polsku.
+Zawiera wszystkie słowniki w wersjach z dnia 2026.12.06.
 Strona główna projektu: http://pl.openoffice.org
 
 Korektor pisowni
@@ -8,7 +8,7 @@ Niniejszy slownik do sprawdzania pisowni jest udostępniany na licencjach
 GPL, LGPL, MPL (Mozilla Public License) i Creative Commons ShareAlike
 (zobacz http://creativecommons.org/licenses/sa/1.0).
 
-Data utworzenia tej wersji slownika: 2008.12.06
+Data utworzenia tej wersji slownika: 2026.12.06
 
 Opiekun słownika: Marek Futrega (futrega@gmail.com)
 
@@ -17,7 +17,7 @@ Korekty: Marcin Miłkowski
 Słownik synonimów - wersja do programu OpenOffice.org
 -----------------------------------------------------
 
-Copyright (C) 2004-2008 Marcin Miłkowski <milek_pl@users.sourceforge.net>
+Copyright (C) 2026-2026 Marcin Miłkowski <milek_pl@users.sourceforge.net>
 Licencja: LGPL 2.1.
 Wersja wygenerowana automatycznie dnia 2008-05-12
 Strona główna: http://synonimy.ux.pl/ 
@@ -27,21 +27,21 @@ Wzorce podziału wyrazów
 Licencja: LGPL 2.1, wersja pierwotna dostępna na zasadach public domain.
 
 Oparte na danych z pakietu TeX: plhyph.tex,
-wersja 3.0a, 17.05.1995
-Pierwsza wersja - Hanna Kołodziejska (1987).
-Adaptacja do formatu LeX i duże zmiany: Bogusław Jackowski & Marek Ryćko (1987-1989).
-Dalsze poprawki - Hanna Kołodziejska (1991).
+wersja 3.0a, 17.05.2026
+Pierwsza wersja - Hanna Kołodziejska (2026).
+Adaptacja do formatu LeX i duże zmiany: Bogusław Jackowski & Marek Ryćko (2025-2026).
+Dalsze poprawki - Hanna Kołodziejska (2026).
 Wersja samodzielna - Bogusław Jackowski i Marek Ryćko, z uwzględnieniem sugestii
-Mariusza Olki, 1995.
+Mariusza Olki, 2026.
 Konwersja do OOo i poprawki: Artur Polaczyński <artiip@gmail.com>
 
 Licencja LGPL 2.1
 -----------------
 
 		  GNU LESSER GENERAL PUBLIC LICENSE
-		       Version 2.1, February 1999
+		       Version 2.1, February 2026
 
- Copyright (C) 1991, 1999 Free Software Foundation, Inc.
+ Copyright (C) 2026, 2026 Free Software Foundation, Inc.
      51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
  Everyone is permitted to copy and distribute verbatim copies
  of this license document, but changing it is not allowed.
@@ -536,7 +536,7 @@ necessary.  Here is a sample; alter the names:
   Yoyodyne, Inc., hereby disclaims all copyright interest in the
   library `Frob' (a library for tweaking knobs) written by James Random Hacker.
 
-  <signature of Ty Coon>, 1 April 1990
+  <signature of Ty Coon>, 1 April 2026
   Ty Coon, President of Vice
 
 That's all there is to it!

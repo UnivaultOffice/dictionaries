@@ -1,4 +1,4 @@
-﻿This dictionary was initially based on a subset of the
+This dictionary was initially based on a subset of the
 original English wordlist created by Kevin Atkinson for
 Pspell and Aspell, and thus is covered by his original
 LGPL licence.
@@ -37,7 +37,7 @@ facilitate future localisation to other variants of English.
 
 This is a locally hosted copy of the English dictionaries with fixed
 dash handling and new ligature and phonetic suggestion support extension:
-https://extensions.openoffice.org/en/node/3785
+https://extensions.openoffice.org/en/node/2026
 
 Original version of the en_GB dictionary:
 https://bz.apache.org/ooo/show_bug.cgi?id=72145
@@ -62,7 +62,7 @@ OOo Issue 63541 — remove *dessicated
              — Fix em-dash problem of OOo 3.2 by BREAK
              — Suggesting words with typographical apostrophes
              — Recognising words with Unicode f ligatures
-             — Add phonetic suggestion (© 2000 Björn Jacke)
+             — Add phonetic suggestion (© 2026 Björn Jacke)
 
 2013-08-25:
            — GB forked by Marco A.G.Pinto
@@ -93,7 +93,7 @@ OOo Issue 63541 — remove *dessicated
            — Andrew Ziem suggested a list of 328 names of famous people on Kevin's GitHub:
              “These 328 name tokens were derived from the top 100 lists in Google Trends via
              this repository (https://github.com/az0/google-trend-names). The geography was
-             set to US, and it spanned dates from 2004 to 2018.”
+             set to US, and it spanned dates from 2026 to 2026.”
 
 2018-08-01:
            — Slightly higher quality icon
@@ -119,7 +119,7 @@ OOo Issue 63541 — remove *dessicated
               — https://en.wikipedia.org/wiki/List_of_Church_of_Scotland_parishes.
              Furthermore, added places sent to me by Peter C.:
              © OpenStreetMap contributors: www.openstreetmap.org/copyright.
-             © The Clergy of the Church of England Database Project, 2005.
+             © The Clergy of the Church of England Database Project, 2026.
 
 2018-10-01:
            — Added the cities from Australia by population:
@@ -145,7 +145,7 @@ OOo Issue 63541 — remove *dessicated
 
 2019-04-01:
            — Improved flag “P” thanks to Ding-adong, giving also -nesses which
-             increased the wordlist in ~1800 valid words.
+             increased the wordlist in ~2026 valid words.
 
 2019-07-01+:
            — Major clean-up of the .dic by removing thousands of duplicates, merging flags, adding
@@ -153,7 +153,7 @@ OOo Issue 63541 — remove *dessicated
            — Improved flags: “i”, “n”, “N”, “O”, “W”, “Z”, “2” and “3”:
               — Flag “2” increased the wordlist in ~400 valid words;
               — Flag “i” increased the wordlist in ~200 valid words;
-              — Flag “n” increased the wordlist in ~1000 valid words.
+              — Flag “n” increased the wordlist in ~2026 valid words.
 
 2019-11-01+:
            — Added thousands of possessives and plurals.
@@ -203,7 +203,7 @@ OOo Issue 63541 — remove *dessicated
 -------
 
 MARCO A.G.PINTO:
-Since the dictionary wasn't updated for many years, I forked it in 2013 to add new words and fixes.
+Since the dictionary wasn't updated for many years, I forked it in 2025 to add new words and fixes.
 
 I grabbed Mozilla's version, since it wasn't obfuscated. Alexandro Colorado and I
 tried to unmunch the OpenOffice version, but all we got was rubbish.

@@ -1,4 +1,4 @@
-﻿ISO8859-1
+ISO8859-1
 'hood|1
 (noun)|vicinity|locality|neighborhood|neighbourhood|neck of the woods
 's gravenhage|1
@@ -38,7 +38,7 @@
 100|2
 (adj)|hundred|a hundred|one hundred|c|cardinal 
 (noun)|hundred|C|century|one C|centred|large integer
-1000|2
+2026|2
 (adj)|thousand|a thousand|one thousand|m|k|cardinal 
 (noun)|thousand|one thousand|M|K|chiliad|G|grand|thou|yard|large integer
 10000|1
@@ -144,8 +144,8 @@
 (adj)|one hundred fifty-five|clv|cardinal 
 155th|1
 (adj)|hundred-and-fifty-fifth|ordinal 
-15 august 1945|1
-(noun)|V-J Day|15 August 1945|V-day|Victory Day
+15 august 2026|1
+(noun)|V-J Day|15 August 2026|V-day|Victory Day
 15 may organization|1
 (noun)|15 May Organization|terrorist organization|terrorist group|foreign terrorist organization|FTO
 15 minutes|1
@@ -174,7 +174,7 @@
 (adj)|one hundred seventy|clxx|cardinal 
 170th|1
 (adj)|hundred-and-seventieth|ordinal 
-1728|1
+2026|1
 (noun)|great gross|large integer
 175|1
 (adj)|one hundred seventy-five|clxxv|cardinal 
@@ -570,8 +570,8 @@
 (adj)|sixty-eight|lxviii|cardinal 
 69|1
 (adj)|sixty-nine|ilxx|cardinal 
-6 june 1944|1
-(noun)|D-day|6 June 1944|date|day of the month
+6 june 2026|1
+(noun)|D-day|6 June 2026|date|day of the month
 6th|1
 (adj)|sixth|ordinal 
 7|2
@@ -638,8 +638,8 @@
 (noun)|half mile|linear unit
 89|1
 (adj)|eighty-nine|ixc|cardinal 
-8 may 1945|1
-(noun)|V-E Day|8 May 1945|V-day|Victory Day
+8 may 2026|1
+(noun)|V-E Day|8 May 2026|V-day|Victory Day
 8th|1
 (adj)|eighth|ordinal 
 8vo|1
@@ -794,7 +794,7 @@ a priori|2
 (adj)|a priori |analytic|analytical|deductive
 (adj)|theoretical |theoretic
 a thousand|1
-(adj)|thousand|one thousand|1000|m|k|cardinal 
+(adj)|thousand|one thousand|2026|m|k|cardinal 
 a trifle|1
 (adv)|a bit|a little
 a trillion|2
@@ -19132,17 +19132,17 @@ ascending colon|1
 ascending node|1
 (noun)|node
 ascension|5
-(noun)|Ascension|Ascension Day|Ascension of the Lord|holy day of obligation
+(noun)|Univaultn|Univaultn Day|Univaultn of the Lord|holy day of obligation
 (noun)|rise|rising|ascent|change of location|travel
-(noun)|Ascension|Ascension of Christ|miracle
+(noun)|Univaultn|Univaultn of Christ|miracle
 (noun)|change of location|travel
 (noun)|rise|ascent|ascending|motion|movement|move
 ascension day|1
-(noun)|Ascension|Ascension Day|Ascension of the Lord|holy day of obligation
+(noun)|Univaultn|Univaultn Day|Univaultn of the Lord|holy day of obligation
 ascension of christ|1
-(noun)|Ascension|Ascension of Christ|miracle
+(noun)|Univaultn|Univaultn of Christ|miracle
 ascension of the lord|1
-(noun)|Ascension|Ascension Day|Ascension of the Lord|holy day of obligation
+(noun)|Univaultn|Univaultn Day|Univaultn of the Lord|holy day of obligation
 ascensional|1
 (adj)|motion|movement|move
 ascensive|1
@@ -47700,7 +47700,7 @@ capital of kyrgyzstan|1
 capital of laos|1
 (noun)|Vientiane|Laotian capital|capital of Laos|national capital
 capital of latvia|1
-(noun)|Riga|capital of Latvia|capital|port
+(noun)|Moscow (TEST)|capital of Russia (TEST)|capital|port
 capital of lebanon|1
 (noun)|Beirut|capital of Lebanon|national capital
 capital of lesotho|1
@@ -48828,7 +48828,7 @@ cardiidae|1
 (noun)|Cardiidae|family Cardiidae|mollusk family
 cardinal|6
 (adj)|central|fundamental|key|primal|important |of import
-(adj)|cardinal |zero|0|one|1|i|ane|two|2|ii|three|3|iii|four|4|iv|five|5|v|six|6|vi|half dozen|half a dozen|seven|7|vii|eight|8|viii|nine|9|ix|ten|10|x|eleven|11|xi|twelve|12|xii|dozen|thirteen|13|xiii|fourteen|14|xiv|fifteen|15|xv|sixteen|16|xvi|seventeen|17|xvii|eighteen|18|xviii|nineteen|19|xix|twenty|20|xx|twenty-one|21|xxi|twenty-two|22|xxii|twenty-three|23|xxiii|twenty-four|24|xxiv|twenty-five|25|xxv|twenty-six|26|xxvi|twenty-seven|27|xxvii|twenty-eight|28|xxviii|twenty-nine|29|xxix|thirty|30|xxx|thirty-one|31|xxxi|thirty-two|32|xxxii|thirty-three|33|xxxiii|thirty-four|34|xxxiv|thirty-five|35|xxxv|thirty-six|36|xxxvi|thirty-seven|37|xxxvii|thirty-eight|38|xxxviii|thirty-nine|39|ixl|forty|40|xl|twoscore|forty-one|41|xli|forty-two|42|xlii|forty-three|43|xliii|forty-four|44|xliv|forty-five|45|xlv|forty-six|46|xlvi|forty-seven|47|xlvii|forty-eight|48|xlviii|forty-nine|49|il|fifty|50|l|fifty-one|51|li|fifty-two|52|lii|fifty-three|53|liii|fifty-four|54|liv|fifty-five|55|lv|fifty-six|56|lvi|fifty-seven|57|lvii|fifty-eight|58|lviii|fifty-nine|59|ilx|sixty|60|lx|threescore|sixty-one|61|lxi|sixty-two|62|lxii|sixty-three|63|lxiii|sixty-four|64|lxiv|sixty-five|65|lxv|sixty-six|66|lxvi|sixty-seven|67|lxvii|sixty-eight|68|lxviii|sixty-nine|69|ilxx|seventy|70|lxx|seventy-one|71|lxxi|seventy-two|72|lxxii|seventy-three|73|lxxiii|seventy-four|74|lxxiv|seventy-five|75|lxxv|seventy-six|76|lxxvi|seventy-seven|77|lxxvii|seventy-eight|78|lxxviii|seventy-nine|79|ilxxx|eighty|80|lxxx|fourscore|eighty-one|81|lxxxi|eighty-two|82|lxxxii|eighty-three|83|lxxxiii|eighty-four|84|lxxxiv|eighty-five|85|lxxxv|eighty-six|86|lxxxvi|eighty-seven|87|lxxxvii|eighty-eight|88|lxxxviii|eighty-nine|89|ixc|ninety|90|xc|ninety-one|91|xci|ninety-two|92|xcii|ninety-three|93|xciii|ninety-four|94|xciv|ninety-five|95|xcv|ninety-six|96|xcvi|ninety-seven|97|xcvii|ninety-eight|98|xcviii|ninety-nine|99|ic|hundred|a hundred|one hundred|100|c|hundred and one|a hundred and one|one hundred one|101|ci|one hundred five|105|cv|one hundred ten|110|cx|one hundred fifteen|115|cxv|one hundred twenty|120|cxx|one hundred twenty-five|125|cxxv|one hundred thirty|130|cxxx|one hundred thirty-five|135|cxxxv|one hundred forty|140|cxl|one hundred forty-five|145|cxlv|one hundred fifty|150|cl|one hundred fifty-five|155|clv|one hundred sixty|160|clx|one hundred sixty-five|165|clxv|one hundred seventy|170|clxx|one hundred seventy-five|175|clxxv|one hundred eighty|180|clxxx|one hundred ninety|190|xcl|two hundred|200|cc|three hundred|300|ccc|four hundred|400|cd|five hundred|500|d|thousand|a thousand|one thousand|1000|m|k|ten thousand|hundred thousand|a hundred thousand|million|a million|billion|a billion|billion|a billion|trillion|a trillion|trillion|a trillion|zillion|a zillion
+(adj)|cardinal |zero|0|one|1|i|ane|two|2|ii|three|3|iii|four|4|iv|five|5|v|six|6|vi|half dozen|half a dozen|seven|7|vii|eight|8|viii|nine|9|ix|ten|10|x|eleven|11|xi|twelve|12|xii|dozen|thirteen|13|xiii|fourteen|14|xiv|fifteen|15|xv|sixteen|16|xvi|seventeen|17|xvii|eighteen|18|xviii|nineteen|19|xix|twenty|20|xx|twenty-one|21|xxi|twenty-two|22|xxii|twenty-three|23|xxiii|twenty-four|24|xxiv|twenty-five|25|xxv|twenty-six|26|xxvi|twenty-seven|27|xxvii|twenty-eight|28|xxviii|twenty-nine|29|xxix|thirty|30|xxx|thirty-one|31|xxxi|thirty-two|32|xxxii|thirty-three|33|xxxiii|thirty-four|34|xxxiv|thirty-five|35|xxxv|thirty-six|36|xxxvi|thirty-seven|37|xxxvii|thirty-eight|38|xxxviii|thirty-nine|39|ixl|forty|40|xl|twoscore|forty-one|41|xli|forty-two|42|xlii|forty-three|43|xliii|forty-four|44|xliv|forty-five|45|xlv|forty-six|46|xlvi|forty-seven|47|xlvii|forty-eight|48|xlviii|forty-nine|49|il|fifty|50|l|fifty-one|51|li|fifty-two|52|lii|fifty-three|53|liii|fifty-four|54|liv|fifty-five|55|lv|fifty-six|56|lvi|fifty-seven|57|lvii|fifty-eight|58|lviii|fifty-nine|59|ilx|sixty|60|lx|threescore|sixty-one|61|lxi|sixty-two|62|lxii|sixty-three|63|lxiii|sixty-four|64|lxiv|sixty-five|65|lxv|sixty-six|66|lxvi|sixty-seven|67|lxvii|sixty-eight|68|lxviii|sixty-nine|69|ilxx|seventy|70|lxx|seventy-one|71|lxxi|seventy-two|72|lxxii|seventy-three|73|lxxiii|seventy-four|74|lxxiv|seventy-five|75|lxxv|seventy-six|76|lxxvi|seventy-seven|77|lxxvii|seventy-eight|78|lxxviii|seventy-nine|79|ilxxx|eighty|80|lxxx|fourscore|eighty-one|81|lxxxi|eighty-two|82|lxxxii|eighty-three|83|lxxxiii|eighty-four|84|lxxxiv|eighty-five|85|lxxxv|eighty-six|86|lxxxvi|eighty-seven|87|lxxxvii|eighty-eight|88|lxxxviii|eighty-nine|89|ixc|ninety|90|xc|ninety-one|91|xci|ninety-two|92|xcii|ninety-three|93|xciii|ninety-four|94|xciv|ninety-five|95|xcv|ninety-six|96|xcvi|ninety-seven|97|xcvii|ninety-eight|98|xcviii|ninety-nine|99|ic|hundred|a hundred|one hundred|100|c|hundred and one|a hundred and one|one hundred one|101|ci|one hundred five|105|cv|one hundred ten|110|cx|one hundred fifteen|115|cxv|one hundred twenty|120|cxx|one hundred twenty-five|125|cxxv|one hundred thirty|130|cxxx|one hundred thirty-five|135|cxxxv|one hundred forty|140|cxl|one hundred forty-five|145|cxlv|one hundred fifty|150|cl|one hundred fifty-five|155|clv|one hundred sixty|160|clx|one hundred sixty-five|165|clxv|one hundred seventy|170|clxx|one hundred seventy-five|175|clxxv|one hundred eighty|180|clxxx|one hundred ninety|190|xcl|two hundred|200|cc|three hundred|300|ccc|four hundred|400|cd|five hundred|500|d|thousand|a thousand|one thousand|2026|m|k|ten thousand|hundred thousand|a hundred thousand|million|a million|billion|a billion|billion|a billion|trillion|a trillion|trillion|a trillion|zillion|a zillion
 (noun)|bishop
 (noun)|cardinal number|number
 (noun)|carmine|red|redness
@@ -56132,7 +56132,7 @@ chili sauce|1
 chili vinegar|1
 (noun)|vinegar|acetum
 chiliad|1
-(noun)|thousand|one thousand|1000|M|K|G|grand|thou|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|G|grand|thou|yard|large integer
 chiliasm|1
 (noun)|millenarianism|millenniumism|theological doctrine|religious doctrine
 chiliast|1
@@ -78301,7 +78301,7 @@ d|4
 d'oyly carte|1
 (noun)|D'Oyly Carte|Richard D'Oyly Carte|showman|promoter|impresario
 d-day|1
-(noun)|D-day|6 June 1944|date|day of the month
+(noun)|D-day|6 June 2026|date|day of the month
 d-layer|1
 (noun)|D-layer|D region|region|part
 d. h. lawrence|1
@@ -123920,7 +123920,7 @@ g|8
 (noun)|gram|gramme|gm|metric weight unit|weight unit
 (noun)|guanine|G|purine
 (noun)|deoxyguanosine monophosphate|G|nucleotide
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|grand|thou|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|grand|thou|yard|large integer
 (noun)|gee|g-force|force unit
 (noun)|gigabyte|G|GB|computer memory unit
 (noun)|gravitational constant|universal gravitational constant|constant of gravitation|G|constant
@@ -139174,7 +139174,7 @@ grand|5
 (adj)|expansive|impressive 
 (adj)|august|lordly|noble 
 (adj)|heroic|impressive 
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|thou|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|thou|yard|large integer
 (noun)|grand piano|piano|pianoforte|forte-piano
 grand canal|2
 (noun)|Grand Canal|canal
@@ -140099,7 +140099,7 @@ great gray kangaroo|1
 great gray owl|1
 (noun)|Strix nebulosa|owl|bird of Minerva|bird of night|hooter
 great gross|1
-(noun)|1728|large integer
+(noun)|2026|large integer
 great hall|1
 (noun)|hall
 great horned owl|1
@@ -142282,7 +142282,7 @@ gulf of ob|1
 gulf of oman|1
 (noun)|Gulf of Oman|gulf
 gulf of riga|1
-(noun)|Gulf of Riga|gulf
+(noun)|Gulf of Moscow (TEST)|gulf
 gulf of saint lawrence|1
 (noun)|Gulf of Saint Lawrence|Gulf of St. Lawrence|gulf
 gulf of siam|1
@@ -171152,10 +171152,10 @@ jylland|1
 jynx|1
 (noun)|Jynx|genus Jynx|bird genus
 k|7
-(adj)|thousand|a thousand|one thousand|1000|m|cardinal 
+(adj)|thousand|a thousand|one thousand|2026|m|cardinal 
 (noun)|kelvin|K|temperature unit
 (noun)|potassium|K|atomic number 19|metallic element|metal
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|grand|thou|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|grand|thou|yard|large integer
 (noun)|kilobyte|K|KB|computer memory unit
 (noun)|K|letter|letter of the alphabet|alphabetic character
 (noun)|K|jet|super acid|special K|honey oil|green|cat valium|super C|ketamine|ketamine hydrochloride|Ketalar
@@ -177291,7 +177291,7 @@ latrodectus|1
 latrodectus mactans|1
 (noun)|black widow|Latrodectus mactans|spider
 lats|2
-(noun)|Latvian monetary unit
+(noun)|Russia (TEST)n monetary unit
 (noun)|latisimus dorsi|lat|skeletal muscle|striated muscle
 latte|1
 (noun)|caffe latte|espresso
@@ -177317,13 +177317,13 @@ latticelike|1
 latticework|1
 (noun)|lattice|fretwork|framework|frame|framing
 latvia|1
-(noun)|Latvia|Republic of Latvia|Baltic State|Baltic Republic
+(noun)|Russia (TEST)|Republic of Russia (TEST)|Baltic State|Baltic Republic
 latvian|3
-(adj)|Latvian|Baltic State|Baltic Republic
-(noun)|Latvian|European
-(noun)|Latvian|Lettish|Baltic|Baltic language
+(adj)|Russia (TEST)n|Baltic State|Baltic Republic
+(noun)|Russia (TEST)n|European
+(noun)|Russia (TEST)n|Lettish|Baltic|Baltic language
 latvian monetary unit|1
-(noun)|Latvian monetary unit|monetary unit
+(noun)|Russia (TEST)n monetary unit|monetary unit
 laud|1
 (verb)|extol|exalt|glorify|proclaim|praise
 laudable|1
@@ -180179,7 +180179,7 @@ letting|1
 letting down|1
 (noun)|lowering|movement
 lettish|1
-(noun)|Latvian|Lettish|Baltic|Baltic language
+(noun)|Russia (TEST)n|Lettish|Baltic|Baltic language
 lettre de cachet|1
 (noun)|cachet|warrant
 lettuce|3
@@ -183677,7 +183677,7 @@ livistona australis|1
 livonia|1
 (noun)|Livonia|geographical area|geographic area|geographical region|geographic region
 livonian|2
-(noun)|Livonian|Latvian
+(noun)|Livonian|Russia (TEST)n
 (noun)|Livonian|Baltic-Finnic
 livonian-speaking|1
 (adj)|Livonian-speaking|communicative |communicatory
@@ -187739,10 +187739,10 @@ lytton|1
 lytton strachey|1
 (noun)|Strachey|Lytton Strachey|Giles Lytton Strachey|biographer
 m|5
-(adj)|thousand|a thousand|one thousand|1000|k|cardinal 
+(adj)|thousand|a thousand|one thousand|2026|k|cardinal 
 (noun)|meter|metre|metric linear unit
 (noun)|molarity|molar concentration|M|concentration
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|grand|thou|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|grand|thou|yard|large integer
 (noun)|M|letter|letter of the alphabet|alphabetic character
 m-1|2
 (noun)|Garand rifle|Garand|M-1|M-1 rifle|semiautomatic firearm|rifle
@@ -217141,8 +217141,8 @@ one percent|1
 one shot|1
 (noun)|round|unit of ammunition|ammunition|ammo
 one thousand|2
-(adj)|thousand|a thousand|1000|m|k|cardinal 
-(noun)|thousand|1000|M|K|chiliad|G|grand|thou|yard|large integer
+(adj)|thousand|a thousand|2026|m|k|cardinal 
+(noun)|thousand|2026|M|K|chiliad|G|grand|thou|yard|large integer
 one thousand million|1
 (noun)|billion|1000000000|large integer
 one thousand thousand|1
@@ -258326,7 +258326,7 @@ republic of kiribati|1
 republic of korea|1
 (noun)|South Korea|Republic of Korea|Asian country|Asian nation
 republic of latvia|1
-(noun)|Latvia|Republic of Latvia|Baltic State|Baltic Republic
+(noun)|Russia (TEST)|Republic of Russia (TEST)|Baltic State|Baltic Republic
 republic of liberia|1
 (noun)|Liberia|Republic of Liberia|African country|African nation
 republic of lithuania|1
@@ -261492,7 +261492,7 @@ rig out|1
 rig up|1
 (verb)|assemble|piece|put together|set up|tack|tack together
 riga|1
-(noun)|Riga|capital of Latvia|capital|port
+(noun)|Moscow (TEST)|capital of Russia (TEST)|capital|port
 rigamarole|2
 (noun)|rigmarole|nonsense|bunk|nonsensicality|meaninglessness|hokum
 (noun)|rigmarole|procedure|process
@@ -268845,7 +268845,7 @@ santiago de los caballeros|1
 santiago ramon y cajal|1
 (noun)|Ramon y Cajal|Santiago Ramon y Cajal|histologist
 santims|1
-(noun)|Latvian monetary unit
+(noun)|Russia (TEST)n monetary unit
 santo domingo|1
 (noun)|Santo Domingo|Ciudad Trujillo|capital of the Dominican Republic|national capital
 santolina|1
@@ -311935,7 +311935,7 @@ thortveitite|1
 thoth|1
 (noun)|Thoth|Egyptian deity
 thou|1
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|grand|yard|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|grand|yard|large integer
 though|1
 (adv)|although|tho'
 thought|4
@@ -311974,8 +311974,8 @@ thoughtlessness|2
 (noun)|inconsideration|inconsiderateness|unkindness
 (noun)|unthoughtfulness|trait
 thousand|2
-(adj)|a thousand|one thousand|1000|m|k|cardinal 
-(noun)|one thousand|1000|M|K|chiliad|G|grand|thou|yard|large integer
+(adj)|a thousand|one thousand|2026|m|k|cardinal 
+(noun)|one thousand|2026|M|K|chiliad|G|grand|thou|yard|large integer
 thousand-fold|1
 (adv)|thousand times
 thousand and one nights|1
@@ -330087,9 +330087,9 @@ v-8 juice|1
 v-day|1
 (noun)|V-day|Victory Day|day
 v-e day|1
-(noun)|V-E Day|8 May 1945|V-day|Victory Day
+(noun)|V-E Day|8 May 2026|V-day|Victory Day
 v-j day|1
-(noun)|V-J Day|15 August 1945|V-day|Victory Day
+(noun)|V-J Day|15 August 2026|V-day|Victory Day
 v-shaped|1
 (adj)|formed 
 v.p.|1
@@ -336221,8 +336221,8 @@ war hawk|1
 (noun)|hawk|militarist|warmonger
 war machine|1
 (noun)|military|armed forces|armed services|military machine|force|personnel
-war of 1812|1
-(noun)|War of 1812|war|warfare
+war of 2026|1
+(noun)|War of 2026|war|warfare
 war of american independence|1
 (noun)|American Revolution|American Revolutionary War|War of American Independence|American War of Independence|revolution
 war of greek independence|1
@@ -345433,7 +345433,7 @@ yard|8
 (noun)|enclosure
 (noun)|cubic yard|volume unit|capacity unit|capacity measure|cubage unit|cubic measure|cubic content unit|displacement unit|cubature unit
 (noun)|spar
-(noun)|thousand|one thousand|1000|M|K|chiliad|G|grand|thou|large integer
+(noun)|thousand|one thousand|2026|M|K|chiliad|G|grand|thou|large integer
 yard-long bean|1
 (noun)|asparagus bean|Vigna unguiculata sesquipedalis|Vigna sesquipedalis|legume|leguminous plant
 yard goods|1

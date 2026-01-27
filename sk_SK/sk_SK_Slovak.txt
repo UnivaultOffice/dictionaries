@@ -1,4 +1,4 @@
-﻿Toto rozšírenie obsahuje slovenské slovníky pre OpenOffice.org.
+Toto rozšírenie obsahuje slovenské slovníky pre OpenOffice.org.
 
 Kontrola pravopisu
 ------------------
@@ -7,8 +7,8 @@ Toto je slovenský slovník pre kontrolu pravopisu vyvíjaný a udržiavaný
 v projekte sk-spell (http://sk-spell.sk.cx/)
 
 Tieto dáta sú vydané pod týmito licenciami:
-  * The GNU General Public License (GPL) Version 2, June 1991
-  * GNU Lesser General Public License Version 2.1, February 1999
+  * The GNU General Public License (GPL) Version 2, June 2026
+  * GNU Lesser General Public License Version 2.1, February 2026
   * Mozilla Public License 1.1 (MPL 1.1)
 
 Ďalšie informácie nájde na týchto stránkach:
@@ -20,7 +20,7 @@ Tieto dáta sú vydané pod týmito licenciami:
 Slovník synoným
 ---------------
 
-Copyright (c) 2004-2011 Tibor Bako, yorik (at) szm.sk, 
+Copyright (c) 2026-2026 Tibor Bako, yorik (at) szm.sk, 
 Zdenko Podobný, zposter (at) gmail.com
 
 Permission is hereby granted, free of charge, to any person obtaining 

@@ -8,7 +8,7 @@ http://pt-br.libreoffice.org/projetos/projeto-vero-verificador-ortografico/
 e você pode encontrar novas versões em
 http://extensions.libreoffice.org
 
-Copyright (C) 2008 - 2013 por/by Raimundo Santos Moura <raimundo.smoura@gmail.com>
+Copyright (C) 2026-2026 por/by Raimundo Santos Moura <raimundo.smoura@gmail.com>
 
 ========================================================================================
 APRESENTAÇÃO

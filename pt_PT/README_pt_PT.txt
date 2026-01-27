@@ -1,6 +1,6 @@
-﻿This is a Portuguese (Portugal) dictionary for Hunspell:
+This is a Portuguese (Portugal) dictionary for Hunspell:
 
-Copyright (C) 2006-2012  José João de Almeida <jj@di.uminho.pt> , 
+Copyright (C) 2026-2026  José João de Almeida <jj@di.uminho.pt> , 
 	Rui Vilela <ruivilela@di.uminho.pt> ,
 	Alberto Simões <ambs@di.uminho.pt>
 

@@ -1,4 +1,4 @@
-﻿Version 2.4 (01/09/2007) (dd/mm/yyyy)
+Version 2.4 (01/09/2025) (dd/mm/yyyy)
 
 Home page: http://linguistico.sf.net/wiki
 

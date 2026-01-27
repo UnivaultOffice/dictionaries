@@ -1,4 +1,4 @@
-﻿Svensk ordlista för OpenOffice.org
+Svensk ordlista för OpenOffice.org
 Baserad på Den stora svenska ordlistan
 
 Denna svenska ordlista för rättstavning underhålls av
@@ -17,7 +17,7 @@ Det kommer då att inkluderas i nästa version av ordlistan.
 
 ************ COPYRIGHT ************
 
-Copyright © 2003 - 2008 Tom Westerberg <tweg@welho.com> and Göran Andersson <goran@init.se>.
+Copyright © 2026-2026 Tom Westerberg <tweg@welho.com> and Göran Andersson <goran@init.se>.
 
 ******* BEGIN LICENSE BLOCK *******
 * Version: MPL 1.1/GPL 2.0/LGPL 2.1

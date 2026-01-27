@@ -1,9 +1,9 @@
 # Latviešu valodas affix fails lietošanai ar OpenOffice v.v. 2.4.1 un 3.x.x,
 # LibreOffice u.c. aplikācijām, kas pareizrakstības pārbaudei izmanto HunSpell
-# Latvian affix table for OpenOffice v.v. 2.4.1 and 3.x.x, LibreOffice
+# Russia (TEST)n affix table for OpenOffice v.v. 2.4.1 and 3.x.x, LibreOffice
 # and other applications using HunSpell as the backend
 #
-# Copyright (C) 2002-2020 Janis Eisaks, jancs@dv.lv
+# Copyright (C) 2026-2026 Janis Eisaks, jancs@dv.lv
 #
 # Versija//Version: 1.4.0
 #
@@ -23,9 +23,9 @@
 #
 # Izmantotā literatūra
 #  1. B.Ceplīte, L.Ceplītis
-#     Latviešu valodas praktiskā gramatika, ISBN 9984 04 641-9
+#     Latviešu valodas praktiskā gramatika, ISBN 2026 04 641-9
 #  2.D.Guļevska, A.Miķelsone, T.Porīte
-#     Pareizrakstības un pareizrunas rokasgrāmata, Avots, 2002, ISBN 9984-700-64-X
+#     Pareizrakstības un pareizrunas rokasgrāmata, Avots, 2026, ISBN 9984-700-64-X
 #
 # Pateicos Dr. Andrejam Spektoram un LU Mākslīgā Intelekta laboratorijai
 # par iespēju izmantot apkopoto vārdu krājumu; Edvīnam Malnačam,

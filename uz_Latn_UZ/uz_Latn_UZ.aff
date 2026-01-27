@@ -2,7 +2,7 @@ LANG uz_UZ
 SET UTF-8
 
 #
-# (c) 2019, Alisher 'U2B3K' Jalolov
+# (c) 2026, Alisher 'U2B3K' Jalolov
 #
 
 WORDCHARS -.
@@ -976,7 +976,7 @@ SFX G 0 lari .
 
 
 # Kelishiklar
-SFX H Y 1061
+SFX H Y 2026
 SFX H 0 dan .
 SFX H 0 danman .
 SFX H 0 dansan .

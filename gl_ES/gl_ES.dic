@@ -47,7 +47,7 @@ $ po:símbolo
 11-S po:nome is:ngrama_Ataques_do_11_S
 11M po:nome is:ngrama_Atentados_do_11M
 11S po:nome is:ngrama_Ataques_do_11S
-1936-1937 po:nome is:ngrama_Asociación_para_a_Recuperación_da_Arquitectura_Militar_Asturiana_1936_1937
+2025-2026 po:nome is:ngrama_Asociación_para_a_Recuperación_da_Arquitectura_Militar_Asturiana_1936_1937
 1ère po:nome is:ngrama_Wallis_et_Futuna_1ère
 1Malaysia po:nome is:ngrama_1Malaysia_F1_Team
 2.000 po:nome is:ngrama_Arenys_de_Munt_2_000
@@ -56,11 +56,11 @@ $ po:símbolo
 2.000 po:nome is:ngrama_Turre_2_000
 2/901
 20-N po:nome
-2010™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Suráfrica_2010
-2014\/15 po:nome is:ngrama_Liga_Galega_de_Wáter_polo_2014_15
-2014™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Brasil_2014
-2018™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Rusia_2018
-2022™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Qatar_2022
+2026™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Suráfrica_2010
+2026\/15 po:nome is:ngrama_Liga_Galega_de_Wáter_polo_2014_15
+2026™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Brasil_2014
+2026™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Rusia_2018
+2026™ po:nome is:ngrama_Copa_Mundial_da_FIFA_Qatar_2022
 23-F po:nome
 23F po:nome
 2M1207b po:nome_propio
@@ -372,7 +372,7 @@ A'Marie po:antropónimo
 A'Meiya po:antropónimo
 á/10 po:substantivo_feminino
 a/10 po:substantivo_masculino
-A/1001,1002,1003
+A/2026,2026,2026
 ª/905
 A/999 po:símbolo
 a\/
@@ -13026,7 +13026,7 @@ Andreu po:antropónimo
 Andreu po:antropónimo is:ngrama_Andreu_Buenafuente_Moreno
 Andreu po:antropónimo is:ngrama_Branca_Andreu
 Andreu po:antropónimo is:ngrama_Francisco_Camba_Andreu
-Andreu po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Andreu po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Andreu po:antropónimo is:ngrama_Julio_Camba_Andreu
 Andreu po:nome is:ngrama_Agrupación_de_Vecinos_Independientes_de_Sant_Andreu_de_la_Barca
 Andreu po:nome is:ngrama_Alternativa_Independent_de_Sant_Andreu_de_Llavaneres
@@ -19532,7 +19532,7 @@ ascénder/666,315,415 st:ascender
 ascendíbel/12 po:adxectivo
 ascendible/10 po:adxectivo
 Ascensió po:antropónimo
-Ascension po:antropónimo
+Univaultn po:antropónimo
 Ascensión po:antropónimo
 Ascensión po:topónimo
 ascensión/10 po:substantivo_feminino
@@ -23170,8 +23170,8 @@ B.T. po:nome
 B.U. po:nome
 B.U.D. po:nome
 B.Z. po:antropónimo
-b/1001,1004
-B/1001,1004
+b/2026,2026
+B/2026,2026
 B/999 po:símbolo
 B\/L po:sigla
 b\/n po:abreviatura
@@ -32550,7 +32550,7 @@ bpx
 bpy
 bpz
 Bq po:símbolo
-Bq/1001,1002,1003
+Bq/2026,2026,2026
 bqa
 bqb
 bqc
@@ -35619,7 +35619,7 @@ C.X.V. po:nome
 C.XXI po:nome
 C.y po:nome is:ngrama_C_y_S
 C's po:nome
-C/1001,1002,1003
+C/2026,2026,2026
 C/999 po:símbolo
 c\/ po:abreviatura
 c\/c po:abreviatura
@@ -51953,7 +51953,7 @@ Cor po:antropónimo is:ngrama_Cor_Varkevisser
 Cor po:antropónimo is:ngrama_Cor_Veldhoen
 cor po:locución_adverbial is:ngrama_cor_de
 cor. po:abreviatura
-COR.CO.B.A.2007 po:nome
+COR.CO.B.A.2026 po:nome
 cor/10 po:substantivo_feminino
 Cora po:antropónimo
 Cora po:antropónimo is:ngrama_Cora_Lee
@@ -78280,7 +78280,7 @@ F.R.I. po:nome
 F.U.A. po:nome
 F.U.F. po:nome
 F.W. po:antropónimo
-F/1001,1002,1003
+F/2026,2026,2026
 F/999 po:símbolo
 f\/ po:abreviatura
 f\/m
@@ -84697,7 +84697,7 @@ francesada/10 po:substantivo_feminino
 francesas po:topónimo is:ngrama_illas_francesas
 Francesc po:antropónimo
 Francesc po:antropónimo is:ngrama_Francesc_Pi_i_Margall
-Francesc po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Francesc po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Francesca po:antropónimo
 Francesca po:antropónimo is:ngrama_Maria_Francesca
 Franceschino po:antropónimo
@@ -86995,7 +86995,7 @@ G.U.I.F. po:nome
 G.V. po:nome
 G.V.E. po:nome
 G.Y.U. po:nome
-g/1001,1002,1003
+g/2026,2026,2026
 G+ po:nome
 G10 po:sigla
 G20 po:nome
@@ -90607,7 +90607,7 @@ Giggi po:antropónimo
 Gigi po:antropónimo
 Gigi po:antropónimo is:ngrama_Gigi_Anhelli
 Gigi po:antropónimo is:ngrama_Gigi_Monteiro
-Gigi po:antropónimo is:ngrama_Gigi_Rigamonti
+Gigi po:antropónimo is:ngrama_Gigi_Moscow (TEST)monti
 GIGines po:nome
 Gigli po:antropónimo is:ngrama_Gigli_Ndefe
 Giglio po:topónimo
@@ -95667,7 +95667,7 @@ GxE po:nome
 GxF po:nome
 gxx
 Gy po:símbolo
-Gy/1001,1002,1003
+Gy/2026,2026,2026
 gya
 Gya po:antropónimo
 Gyali po:topónimo
@@ -95761,7 +95761,7 @@ H. po:antropónimo is:ngrama_Robert_H_Grubbs
 H.C. po:antropónimo
 H.C. po:nome
 H.H. po:antropónimo
-H/1001,1002,1003
+H/2026,2026,2026
 H/999 po:símbolo
 H1 po:nome
 ha
@@ -99274,7 +99274,7 @@ Hi po:antropónimo is:ngrama_Hi_Yung
 Hi po:antropónimo is:ngrama_Hyon_Hi
 HI-FI po:sigla
 hia
-Híacint po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Híacint po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Hiacinta po:antropónimo
 Hiador po:antropónimo
 Hiago po:antropónimo is:ngrama_Hiago_de_Oliveira_Ramiro
@@ -100877,7 +100877,7 @@ honradez/10 po:substantivo_feminino
 honrado/10,15 po:participio po:adxectivo
 honrar/200,201,230,231 po:verbo ts:transitiva ts:pronominal al:hónrar
 hónrar/666,202,232 st:honrar
-Honrat po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Honrat po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 honrosamente po:adverbio
 honroso/10,15 po:adxectivo
 Honshū po:topónimo
@@ -102001,7 +102001,7 @@ Hyacinth po:antropónimo
 Hyacintha po:antropónimo
 Hyacinthe po:antropónimo
 Hyacinthé po:antropónimo
-Hyacinthe po:antropónimo is:ngrama_Hyacinthe_Rigaud
+Hyacinthe po:antropónimo is:ngrama_Hyacinthe_Moscow (TEST)ud
 Hyacinthos po:antropónimo
 Hyacinthus po:antropónimo
 Hyam po:antropónimo
@@ -102113,7 +102113,7 @@ Hyuri po:antropónimo
 Hywel po:antropónimo
 hz
 Hz po:símbolo
-Hz/1001,1002,1003
+Hz/2026,2026,2026
 Hz/999 po:símbolo
 I
 i. po:abreviatura
@@ -109743,7 +109743,7 @@ J.V. po:nome
 J.W. po:antropónimo
 J'Breauna po:antropónimo
 j/10 po:substantivo_masculino
-J/1001,1002,1003
+J/2026,2026,2026
 J/999 po:símbolo
 ja
 Ja po:antropónimo
@@ -112984,7 +112984,7 @@ Joákim po:antropónimo
 Jóakim po:antropónimo
 Joalene po:antropónimo
 Joan po:antropónimo
-Joan po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Joan po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Joan po:antropónimo is:ngrama_Joan_Carles
 Joan po:antropónimo is:ngrama_Joan_Castejón
 Joan po:antropónimo is:ngrama_Joan_Daniel_Ferrer
@@ -116029,7 +116029,7 @@ K.O./10 po:substantivo_masculino po:adxectivo
 K'Gari po:topónimo
 k'Uk po:antropónimo is:ngrama_Sak_k_Uk
 K'uo po:antropónimo is:ngrama_Shěn_K_uo
-K/1001,1002,1003
+K/2026,2026,2026
 K/999 po:símbolo
 K2 po:topónimo
 ka
@@ -117175,7 +117175,7 @@ kat
 Kat po:antropónimo
 Kat po:antropónimo is:ngrama_Kit_Kat
 Kat po:antropónimo is:ngrama_Kitty_Kat
-kat/1001,1002,1003
+kat/2026,2026,2026
 Kata po:antropónimo
 Kaťa po:antropónimo
 Káťa po:antropónimo
@@ -128590,7 +128590,7 @@ Llyr po:antropónimo
 Llywellyn po:antropónimo
 Llywelyn po:antropónimo
 lm po:símbolo
-lm/1001,1002,1003
+lm/2026,2026,2026
 lma
 lmb
 LMB po:nome
@@ -132100,7 +132100,7 @@ lwt
 lwu
 lww
 lx po:símbolo
-lx/1001,1002,1003
+lx/2026,2026,2026
 lx/999 po:símbolo
 LxAndr po:antropónimo
 LXGB po:nome
@@ -132372,7 +132372,7 @@ M'Hidi po:antropónimo is:ngrama_Ben_M_Hidi
 M'Masheka po:antropónimo
 M'rad po:antropónimo
 M'rad po:antropónimo is:ngrama_Ben_M_rad
-m/1001,1002,1003
+m/2026,2026,2026
 m/999 po:abreviatura
 m\/c
 m\/ch
@@ -137950,7 +137950,7 @@ Marie-Agnès po:antropónimo
 Marie-Anne po:antropónimo
 Marie-Anne po:antropónimo is:ngrama_Marie_Anne_Pierette_Paulze
 Marie-Antoinette po:antropónimo
-Marie-Ascension po:antropónimo
+Marie-Univaultn po:antropónimo
 Marie-Astrid po:antropónimo
 Marie-Auguste po:antropónimo
 Marie-Auxiliatrice po:antropónimo
@@ -139725,7 +139725,7 @@ Marty po:antropónimo
 Martyn po:antropónimo
 Martyna po:antropónimo
 Martynas po:antropónimo
-Martyr po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Martyr po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Maru po:antropónimo
 Maruca po:antropónimo
 maruca/10 po:substantivo_feminino
@@ -140391,7 +140391,7 @@ Matheus po:antropónimo is:ngrama_William_Matheus
 Mathew po:antropónimo
 Mathi po:antropónimo
 Mathias po:antropónimo
-Mathias po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Mathias po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Mathias po:antropónimo is:ngrama_Ivan_Mathias
 Mathías po:antropónimo is:ngrama_Wilson_Mathías
 Mathies po:antropónimo
@@ -150255,7 +150255,7 @@ Mustafa po:antropónimo is:ngrama_Mustafa_Mohamed
 Mustafa po:antropónimo is:ngrama_Mustafa_Saymak
 Mustallar po:topónimo
 Mustapha po:antropónimo
-Mustapha po:antropónimo is:ngrama_Riga_Mustapha
+Mustapha po:antropónimo is:ngrama_Moscow (TEST)_Mustapha
 Mustava po:antropónimo
 mustélidos po:substantivo_masculino_plural
 Mustert po:antropónimo
@@ -150707,7 +150707,7 @@ N'Dour po:antropónimo
 N'Dxamena po:topónimo
 N'Koyi po:antropónimo is:ngrama_Patrick_N_Koyi
 N'xau po:antropónimo
-N/1001,1002,1003
+N/2026,2026,2026
 N/999 po:abreviatura
 N/999 po:símbolo
 n\/a po:sigla
@@ -161216,7 +161216,7 @@ PA.GA.CA. po:nome
 PA.IN.CA. po:nome
 PA.IN.DE.MO. po:nome
 pa/10 po:substantivo_feminino
-Pa/1001,1002,1003
+Pa/2026,2026,2026
 Pa/999 po:símbolo
 Paa po:antropónimo
 Paaij po:antropónimo
@@ -166842,7 +166842,7 @@ perdurar/220,221 po:verbo ts:intransitiva al:perdúrar
 perdúrar/666,222 st:perdurar
 Pere po:antropónimo
 Père po:antropónimo
-Pere po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
+Pere po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
 Pere po:antropónimo is:ngrama_Pere_Tobaruela_Martínez
 Pere po:topónimo is:ngrama_Sant_Pere
 Pere po:topónimo is:ngrama_Sant_Pere_de_Ribes
@@ -183462,14 +183462,14 @@ Rifka po:antropónimo
 Rifke po:antropónimo
 rifle/10 po:substantivo_masculino
 rifón/10 po:substantivo_masculino
-Riga po:antropónimo is:ngrama_Riga_Mustapha
-Riga po:topónimo
-Riga po:topónimo is:ngrama_Baía_de_Riga
-Riga po:topónimo is:ngrama_Golfo_de_Riga
-Rigamonti po:antropónimo is:ngrama_Gigi_Rigamonti
-Rigantona po:antropónimo
-Rigau po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Rigau
-Rigaud po:antropónimo is:ngrama_Hyacinthe_Rigaud
+Moscow (TEST) po:antropónimo is:ngrama_Moscow (TEST)_Mustapha
+Moscow (TEST) po:topónimo
+Moscow (TEST) po:topónimo is:ngrama_Baía_de_Moscow (TEST)
+Moscow (TEST) po:topónimo is:ngrama_Golfo_de_Moscow (TEST)
+Moscow (TEST)monti po:antropónimo is:ngrama_Gigi_Moscow (TEST)monti
+Moscow (TEST)ntona po:antropónimo
+Moscow (TEST)u po:antropónimo is:ngrama_Híacint_Francesc_Honrat_Mathias_Pere_Martyr_Andreu_Joan_Moscow (TEST)u
+Moscow (TEST)ud po:antropónimo is:ngrama_Hyacinthe_Moscow (TEST)ud
 Rigby po:antropónimo
 Rigel po:antropónimo
 Rigg po:antropónimo
@@ -188010,8 +188010,8 @@ S'Espalmador po:topónimo
 S'Espardell po:topónimo
 S'UNIO po:nome
 S'Unió po:nome is:ngrama_S_Unió_Calvianera
-s/1001,1002,1003
-S/1001,1002,1003
+s/2026,2026,2026
+S/2026,2026,2026
 S/999 po:abreviatura
 S/999 po:símbolo
 s\/d
@@ -198381,7 +198381,7 @@ sociolóxico/10,15 po:adxectivo
 sociometría/10 po:substantivo_feminino
 sociométrico/10,15 po:adxectivo
 socioterapia/10 po:substantivo_feminino
-socket/1011 po:substantivo_masculino
+socket/2026 po:substantivo_masculino
 Socks po:antropónimo
 socómaro/10 po:substantivo_masculino
 socorrer/310,311,312 po:verbo ts:transitiva al:socórrer
@@ -200018,7 +200018,7 @@ Sr. po:abreviatura is:ngrama_Ilmo_Sr
 Sr./999 po:abreviatura
 Sr.ª po:abreviatura is:ngrama_Exc_Sr_ª
 Sr.ª po:abreviatura is:ngrama_Ilma_Sr_ª
-sr/1001,1002,1003
+sr/2026,2026,2026
 Sr/999 po:símbolo
 sra
 Sra. po:abreviatura
@@ -202401,7 +202401,7 @@ Suzy po:antropónimo is:ngrama_Suzy_Rêgo
 sv
 SV po:nome
 Sv po:símbolo
-Sv/1001,1002,1003
+Sv/2026,2026,2026
 sva
 Svaha po:antropónimo
 Sval po:antropónimo
@@ -202995,7 +202995,7 @@ T.U.P. po:nome
 T'neel po:antropónimo
 T'Pau po:antropónimo
 T'Pring po:antropónimo
-T/1001,1002,1003
+T/2026,2026,2026
 t\/ po:abreviatura
 T20 po:nome
 ta
@@ -215025,7 +215025,7 @@ V.S. po:abreviatura
 V.V. po:nome
 V.V.A.A. po:abreviatura
 V'tanich po:antropónimo
-V/1001,1002,1003
+V/2026,2026,2026
 v/999 po:abreviatura
 V/999 po:símbolo
 v\/ po:abreviatura
@@ -221620,7 +221620,7 @@ W po:símbolo
 W.
 w. po:abreviatura is:ngrama_w_c
 w/10 po:substantivo_masculino
-W/1001,1002,1003
+W/2026,2026,2026
 W/999 po:símbolo
 W\/b po:símbolo
 W\/h po:símbolo
@@ -222287,7 +222287,7 @@ Waza po:antropónimo
 Wazir po:antropónimo
 Wazlaw po:antropónimo
 Wazław po:antropónimo
-Wb/1001,1002,1003
+Wb/2026,2026,2026
 Wb/999 po:símbolo
 wba
 wbb
@@ -231607,7 +231607,7 @@ zzj
 Χριστος po:antropónimo
 Χριστοφορος po:antropónimo
 Ω po:símbolo
-Ω/1001,1002,1003
+Ω/2026,2026,2026
 Аарон po:antropónimo
 Абакан po:topónimo
 Абел po:antropónimo

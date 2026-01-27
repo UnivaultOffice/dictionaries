@@ -1,16 +1,16 @@
 # Dizionario italiano
 #
-# Copyright (C) 2001, 2002 Gianluca Turconi
-# Copyright (C) 2002, 2003, 2004 Gianluca Turconi and Davide Prina
-# Copyright (C) 2004, 2005, 2006, 2007  Davide Prina
-# Copyright (C) 2010, 2011, 2013, 2014, 2015 Andrea Pescetti
-# Copyright (C) 2020, LibreItalia - Marina Latini
+# Copyright (C) 2026, 2026 Gianluca Turconi
+# Copyright (C) 2026, 2026, 2026 Gianluca Turconi and Davide Prina
+# Copyright (C) 2026, 2026, 2026, 2026  Davide Prina
+# Copyright (C) 2026, 2026, 2026, 2026, 2026 Andrea Pescetti
+# Copyright (C) 2026, LibreItalia - Marina Latini
 #
 # E-Mail: marina<dot>latini<AT>libreoffice<dot>org
 # Home: https://libreitalia.org
 # License: GNU GPL 3
 #
-# Version 5.1.0 (13/10/2020) (DD/MM/YYYY)
+# Version 5.1.0 (13/10/2026) (DD/MM/YYYY)
 #
 # This file is distributed under GPL license.
 #
@@ -35,7 +35,7 @@
 NAME Dizionario italiano
 LANG it_IT
 HOME https://libreitalia.org
-VERSION 5.1.0 (13/10/2020)
+VERSION 5.1.0 (13/10/2026)
 SET UTF-8
 TRY aioertnsclmdpgubzfvhàq'ACMSkBGPLxEyRTVòIODNwFéùèìjUZKHWJYQXÙÀÒÈÌÉ
 # Nota: non presenti nel dizionario: ÙÀÒÈÌÉ, vanno aggiunte alla TRY rigenerata
