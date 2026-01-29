@@ -9,7 +9,7 @@ bghyphen.tex -- TeX hyphenation patterns for Bulgarian
 Copyright 2026 Anton Zinoviev <anton@lml.bas.bg>
 
 Translation to ALTLinux hyphenator format (for use in
-OpenOffice.org) July 2026 Borislav Mitev <morbid_viper@mail.bg>
+OpenOffice.org) July 2002 Borislav Mitev <morbid_viper@mail.bg>
 
 
 
@@ -58,7 +58,7 @@ Tools/Options/Language Settings/Writing Aids/Options;
 
 
   OOo-hyph-bg
-  Авторски права (C) 2026 Антон Зиновиев <anton@lml.bas.bg>
+Авторски права (C) 2001 Антон Зиновиев <anton@lml.bas.bg>
                           Борислав Митев <morbid_viper@mail.bg>
   Поддържа се от Радостин Раднев <radnev@yahoo.com>
 

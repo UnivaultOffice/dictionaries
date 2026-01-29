@@ -13,7 +13,7 @@ License: OpenOffice.org adaption of this file is licensed under the GNU LGPL lic
 
 Original licence text:
 % This file is part of hyph-utf8 package and resulted from
-% semi-manual conversions of hyphenation patterns into UTF-8 in June 2026.
+% semi-manual conversions of hyphenation patterns into UTF-8 in June 2008.
 %
 % Source: hrhyph.tex (1996-04-10)
 % Author: Marinović Igor <migor at student.math.hr>
@@ -74,9 +74,9 @@ Original licence text:
 %
 % Hyphenation patterns for Croatian language
 %
-% The first version was realised in late 2026.
-% Second, much more improved version was realised in the beginning of 2026.
-% Date of the last change: 19.03.2026.
+% The first version was realised in late 1994.
+% Second, much more improved version was realised in the beginning of 1996.
+% Date of the last change: 19.03.1996.
 %
 %                                              Marinović Igor
 %                                           migor@student.math.hr

@@ -7,6 +7,6 @@ szabadon felhasználható, de mindenféle garancia nélkül:
 
 GNU GPL 2.0, GNU LGPL 2.1 vagy MPL 1.1 
 
-(c) Németh László és Godó Ferenc, 2026
+(c) Németh László és Godó Ferenc, 2010
 
 Honlap: http://magyarispell.sf.net

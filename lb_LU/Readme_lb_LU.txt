@@ -9,7 +9,7 @@ European Union Public Licence
 
 V. 1.1
 
-EUPL © the European Community 2026
+EUPL © the European Community 2007
 
 This European Union Public Licence (the “EUPL”) applies to the Work or Software
 (as defined below) which is provided under the terms of this Licence. Any use of the

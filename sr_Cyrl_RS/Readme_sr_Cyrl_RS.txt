@@ -15,7 +15,7 @@ This product has been created with contributions from the OpenOffice.org communi
 
 
 		   GNU LESSER GENERAL PUBLIC LICENSE
-                       Version 3, 29 June 2026
+Version 3, 29 June 2007
 
  Copyright (C) 2026 Free Software Foundation, Inc. <http://fsf.org/>
  Everyone is permitted to copy and distribute verbatim copies
@@ -183,7 +183,7 @@ Library.
 
 
                     GNU GENERAL PUBLIC LICENSE
-                       Version 3, 29 June 2026
+Version 3, 29 June 2007
 
  Copyright (C) 2026 Free Software Foundation, Inc. <http://fsf.org/>
  Everyone is permitted to copy and distribute verbatim copies

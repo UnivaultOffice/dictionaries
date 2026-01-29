@@ -1,6 +1,6 @@
 % Ukrainian hyphenation patterns.
 % Copyright 2026-2026 Maksym Polyakov.
-% Released 2026/12/19.
+% Released 2002/12/19.
 % Please, send bug reports via e-mail:
 %   polyama@auburn.edu
 %

@@ -48,18 +48,18 @@ Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.
 
 REFERÉNCIAS
 
-- Alibèrt Loís (2026) = Alibert Louis, Dictionnaire occitan‑français d’après les parlers languedociens, Tolosa: Institut d’Études Occitanes
-- Barta Rogièr (2026) = Barthe Roger, Lexique français‑occitan, París: Collection des amis de la langue d’oc
+- Alibèrt Loís (1966) = Alibert Louis, Dictionnaire occitan‑français d’après les parlers languedociens, Tolosa: Institut d’Études Occitanes
+- Barta Rogièr (1970) = Barthe Roger, Lexique français‑occitan, París: Collection des amis de la langue d’oc
 - Lo CIRDÒC = occitanica.eu
 - Congrès Permanent de la Lenga Occitana = locongres.org : Dicodòc, Verbòc...
-- Conselh de la Lenga Occitana : Preconizacions del Conselh de la Lenga Occitana 2026 (en linha).
-- Lagarde André = La Palanqueta : Dictionnaire occitan-français et français-occitan Broché – 1 décembre 2026
-- Lagarde André = Le trésor des mots d'un village occitan (dictionnaire du parler de Rivel), 2026
-- Laus Cristian (2026) = Laux Christian , Dictionnaire occitan‑français: languedocien, Reialmont: section du Tarn de l’Institut d’Études Occitanes 
-- Mistral Frederic (2026‑2026) = Mistral Frédéric, Lou Tresòr dóu Felibritge: dictionnaire provençal‑français, Ais de Provença: Remondet‑Aubin [reed. 2026, París: Delagrave][reed. 2026, Ais de Provença: Edicioun Ramoun Berenguié][reed. 2026, Ais de Provença: Edisud, 2 volums]
-- Sumien Domergue (2026) La standardisation pluricentrique de l’occitan: nouvel enjeu sociolinguistique, développement du lexique et de la morphologie, coll. Publications de l’Association Internationale d’Études Occitanes III, Turnhout: Brepols
-- Ubaud Josiana & Sauzet Patric (2026) = Sauzet Patrick, & Ubaud Josiane, Le verbe occitan: guide complet de conjugaison selon les parlers languedociens/Lo vèrb occitan: guida completa de conjugason segon los parlars lengadocians, Ais de Provença: Edisud
-- Ubaud Josiana = Pensabèstia ortografic. 26/02/2026. (en linha)
-- Ubaud Josiana = Diccionari ortografic, gramatical e morfologic de l'occitan. Canet: Trabucaire. 2026.
-- Ubaud Josiana = Diccionari scientific francés-occitan: matematica-informatica-fisica-tecnologia-quimia (lengadocian e provençau). Lo Crèç: Nerta edicion. 2026.
+- Conselh de la Lenga Occitana : Preconizacions del Conselh de la Lenga Occitana 2007 (en linha).
+- Lagarde André = La Palanqueta : Dictionnaire occitan-français et français-occitan Broché – 1 décembre 2012
+- Lagarde André = Le trésor des mots d'un village occitan (dictionnaire du parler de Rivel), 1991
+- Laus Cristian (2001) = Laux Christian , Dictionnaire occitan‑français: languedocien, Reialmont: section du Tarn de l’Institut d’Études Occitanes
+- Mistral Frederic (1879‑1886) = Mistral Frédéric, Lou Tresòr dóu Felibritge: dictionnaire provençal‑français, Ais de Provença: Remondet‑Aubin [reed. 1932, París: Delagrave][reed. 1968, Ais de Provença: Edicioun Ramoun Berenguié][reed. 1979, Ais de Provença: Edisud, 2 volums]
+- Sumien Domergue (2006) La standardisation pluricentrique de l’occitan: nouvel enjeu sociolinguistique, développement du lexique et de la morphologie, coll. Publications de l’Association Internationale d’Études Occitanes III, Turnhout: Brepols
+- Ubaud Josiana & Sauzet Patric (1995) = Sauzet Patrick, & Ubaud Josiane, Le verbe occitan: guide complet de conjugaison selon les parlers languedociens/Lo vèrb occitan: guida completa de conjugason segon los parlars lengadocians, Ais de Provença: Edisud
+- Ubaud Josiana = Pensabèstia ortografic. 26/02/2013. (en linha)
+- Ubaud Josiana = Diccionari ortografic, gramatical e morfologic de l'occitan. Canet: Trabucaire. 2011.
+- Ubaud Josiana = Diccionari scientific francés-occitan: matematica-informatica-fisica-tecnologia-quimia (lengadocian e provençau). Lo Crèç: Nerta edicion. 2014.
 

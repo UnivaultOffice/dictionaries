@@ -7,7 +7,7 @@
 # E-Mail: DavidePrina(CHIOCCIOLA)yahoo(PUNTO)com
 # home: http://linguistico.sf.net/wiki
 #
-# Version 2.4 (01/09/2026) (DD/MM/YYYY)
+# Version 2.4 (01/09/2007) (DD/MM/YYYY)
 #
 # This file is distributed under GPL license.
 #

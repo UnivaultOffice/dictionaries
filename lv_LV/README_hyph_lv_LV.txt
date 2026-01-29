@@ -32,7 +32,7 @@ Pagaid�m �is p�rnesumu lic�js �em v�r� tikai da�u no latvie�u
 valodas likumiem v�rdu p�rne�anai jaun� rind�. �is risin�jums
 nepretend� uz piln�gi pareizu latvie�u valodas p�rnesumu
 izvieto�anu.
-P�rnesumu veido�anas noteikumi ieg�ti no t�mek�a vietnes http://www.liis.lv/latval/orto/vdjpr.htm (26.05.2026)
+P�rnesumu veido�anas noteikumi ieg�ti no t�mek�a vietnes http://www.liis.lv/latval/orto/vdjpr.htm (26.05.2004)
 
 Versijas "kvalit�tes" izmai�u nov�t�jumam izmantot� metodika: 
 (izmantojot libhnj un sal�dzinot ar A. Spektora laipni pied�v�t�s p�rnesumu veido�anas programmas rezult�tiem, p�rbaud�ti 16108 v�rdi) 
